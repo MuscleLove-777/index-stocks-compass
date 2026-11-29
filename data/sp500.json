@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 12:42 JST",
+  "updated": "2026-11-29 11:49 JST",
   "members": [
     {
       "ticker": "MMM",
@@ -3116,7 +3116,7 @@
       "close": 434.01,
       "prev_close": 428.74,
       "change_pct": 1.23,
-      "volume": 321256,
+      "volume": 321252,
       "last_date": "2026-11-27",
       "market_cap": 0,
       "currency": "USD"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 12:42 JST",
+  "updated": "2026-11-29 11:49 JST",
   "members": [
     {
       "ticker": "ADANIENT.NS",
@@ -188,10 +188,10 @@
       "wiki_ticker": "EICHERMOT",
       "name": "Eicher Motors",
       "sector": "Automobile and Auto Components",
-      "close": NaN,
+      "close": 8003.5,
       "prev_close": 8180.0,
-      "change_pct": NaN,
-      "volume": 441434,
+      "change_pct": -2.16,
+      "volume": 441446,
       "last_date": "2026-11-27",
       "market_cap": 0,
       "currency": "INR"
@@ -305,10 +305,10 @@
       "wiki_ticker": "INDIGO",
       "name": "IndiGo",
       "sector": "Services",
-      "close": NaN,
+      "close": 5659.6,
       "prev_close": 5625.0,
-      "change_pct": NaN,
-      "volume": 863149,
+      "change_pct": 0.62,
+      "volume": 863174,
       "last_date": "2026-11-27",
       "market_cap": 0,
       "currency": "INR"
@@ -617,10 +617,10 @@
       "wiki_ticker": "TITAN",
       "name": "Titan Company",
       "sector": "Consumer Durables",
-      "close": NaN,
+      "close": 4675.3,
       "prev_close": 4631.1,
-      "change_pct": NaN,
-      "volume": 1519538,
+      "change_pct": 0.95,
+      "volume": 1520101,
       "last_date": "2026-11-27",
       "market_cap": 0,
       "currency": "INR"
