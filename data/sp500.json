@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 06:19 JST",
+  "updated": "2026-12-04 19:55 JST",
   "members": [
     {
       "ticker": "MMM",
@@ -9,7 +9,7 @@
       "close": 190.97,
       "prev_close": 191.92,
       "change_pct": -0.49,
-      "volume": 2058331,
+      "volume": 2423600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -22,7 +22,7 @@
       "close": 66.37,
       "prev_close": 65.03,
       "change_pct": 2.06,
-      "volume": 1251968,
+      "volume": 1253000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -35,7 +35,7 @@
       "close": 102.11,
       "prev_close": 106.08,
       "change_pct": -3.74,
-      "volume": 9440167,
+      "volume": 9723200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -48,7 +48,7 @@
       "close": 285.6,
       "prev_close": 286.2,
       "change_pct": -0.21,
-      "volume": 3647318,
+      "volume": 3889500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -61,7 +61,7 @@
       "close": 249.7,
       "prev_close": 235.43,
       "change_pct": 6.06,
-      "volume": 6191711,
+      "volume": 6394300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -74,7 +74,7 @@
       "close": 217.81,
       "prev_close": 222.81,
       "change_pct": -2.24,
-      "volume": 4015194,
+      "volume": 4023700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -87,7 +87,7 @@
       "close": 490.43,
       "prev_close": 457.75,
       "change_pct": 7.14,
-      "volume": 27890671,
+      "volume": 28118500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -113,7 +113,7 @@
       "close": 123.51,
       "prev_close": 124.95,
       "change_pct": -1.15,
-      "volume": 2019710,
+      "volume": 2085700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -126,7 +126,7 @@
       "close": 181.73,
       "prev_close": 183.92,
       "change_pct": -1.19,
-      "volume": 1372103,
+      "volume": 1597500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -139,7 +139,7 @@
       "close": 323.63,
       "prev_close": 320.99,
       "change_pct": 0.82,
-      "volume": 730302,
+      "volume": 772800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -152,7 +152,7 @@
       "close": 182.18,
       "prev_close": 184.32,
       "change_pct": -1.16,
-      "volume": 3032706,
+      "volume": 3033200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -165,7 +165,7 @@
       "close": 101.44,
       "prev_close": 94.97,
       "change_pct": 6.81,
-      "volume": 8790920,
+      "volume": 8797800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -178,7 +178,7 @@
       "close": 85.76,
       "prev_close": 83.71,
       "change_pct": 2.45,
-      "volume": 1937216,
+      "volume": 1938700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -191,7 +191,7 @@
       "close": 39.37,
       "prev_close": 40.15,
       "change_pct": -1.94,
-      "volume": 3759472,
+      "volume": 3769700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -204,7 +204,7 @@
       "close": 154.9,
       "prev_close": 158.6,
       "change_pct": -2.33,
-      "volume": 587108,
+      "volume": 604400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -217,7 +217,7 @@
       "close": 192.74,
       "prev_close": 191.78,
       "change_pct": 0.5,
-      "volume": 928241,
+      "volume": 1012300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -230,7 +230,7 @@
       "close": 73.86,
       "prev_close": 73.36,
       "change_pct": 0.68,
-      "volume": 2151974,
+      "volume": 2405000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -243,7 +243,7 @@
       "close": 262.86,
       "prev_close": 265.93,
       "change_pct": -1.15,
-      "volume": 1396051,
+      "volume": 1398700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -256,7 +256,7 @@
       "close": 291.71,
       "prev_close": 291.63,
       "change_pct": 0.03,
-      "volume": 27411213,
+      "volume": 27683700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -269,7 +269,7 @@
       "close": 287.74,
       "prev_close": 288.49,
       "change_pct": -0.26,
-      "volume": 14437887,
+      "volume": 14569900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -282,7 +282,7 @@
       "close": 77.13,
       "prev_close": 77.34,
       "change_pct": -0.27,
-      "volume": 4753589,
+      "volume": 5224900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -295,7 +295,7 @@
       "close": 258.78,
       "prev_close": 262.47,
       "change_pct": -1.41,
-      "volume": 34303655,
+      "volume": 34695800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -308,7 +308,7 @@
       "close": 44.69,
       "prev_close": 44.54,
       "change_pct": 0.34,
-      "volume": 2439186,
+      "volume": 2439200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -321,7 +321,7 @@
       "close": 114.24,
       "prev_close": 114.66,
       "change_pct": -0.37,
-      "volume": 2982375,
+      "volume": 2982400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -334,7 +334,7 @@
       "close": 130.3,
       "prev_close": 130.29,
       "change_pct": 0.01,
-      "volume": 1937336,
+      "volume": 1938800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -347,7 +347,7 @@
       "close": 313.06,
       "prev_close": 320.43,
       "change_pct": -2.3,
-      "volume": 2170137,
+      "volume": 2350300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -360,7 +360,7 @@
       "close": 79.56,
       "prev_close": 81.48,
       "change_pct": -2.36,
-      "volume": 2854744,
+      "volume": 2864800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -373,7 +373,7 @@
       "close": 181.78,
       "prev_close": 182.89,
       "change_pct": -0.61,
-      "volume": 1717248,
+      "volume": 1717900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -386,7 +386,7 @@
       "close": 155.28,
       "prev_close": 153.38,
       "change_pct": 1.24,
-      "volume": 1469633,
+      "volume": 1469800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -399,7 +399,7 @@
       "close": 499.05,
       "prev_close": 500.37,
       "change_pct": -0.26,
-      "volume": 368205,
+      "volume": 369700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -412,7 +412,7 @@
       "close": 243.09,
       "prev_close": 242.15,
       "change_pct": 0.39,
-      "volume": 976046,
+      "volume": 979300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -425,7 +425,7 @@
       "close": 477.52,
       "prev_close": 482.4,
       "change_pct": -1.01,
-      "volume": 1638532,
+      "volume": 1651000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -438,7 +438,7 @@
       "close": 82.08,
       "prev_close": 81.86,
       "change_pct": 0.27,
-      "volume": 11588458,
+      "volume": 11596800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -451,7 +451,7 @@
       "close": 365.89,
       "prev_close": 351.77,
       "change_pct": 4.01,
-      "volume": 3971233,
+      "volume": 3978000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -464,7 +464,7 @@
       "close": 334.87,
       "prev_close": 340.03,
       "change_pct": -1.52,
-      "volume": 1114743,
+      "volume": 1114800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -477,7 +477,7 @@
       "close": 45.2,
       "prev_close": 48.02,
       "change_pct": -5.87,
-      "volume": 5413853,
+      "volume": 5417300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -490,7 +490,7 @@
       "close": 124.28,
       "prev_close": 122.79,
       "change_pct": 1.21,
-      "volume": 3371207,
+      "volume": 3374000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -503,7 +503,7 @@
       "close": 346.85,
       "prev_close": 350.95,
       "change_pct": -1.17,
-      "volume": 32887463,
+      "volume": 33510000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -516,7 +516,7 @@
       "close": 344.08,
       "prev_close": 331.23,
       "change_pct": 3.88,
-      "volume": 5635156,
+      "volume": 5990200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -529,7 +529,7 @@
       "close": 400.83,
       "prev_close": 422.37,
       "change_pct": -5.1,
-      "volume": 4133433,
+      "volume": 4193900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -542,7 +542,7 @@
       "close": 38.06,
       "prev_close": 37.21,
       "change_pct": 2.28,
-      "volume": 4514151,
+      "volume": 4514300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -555,7 +555,7 @@
       "close": 104.36,
       "prev_close": 106.23,
       "change_pct": -1.76,
-      "volume": 1399748,
+      "volume": 1430300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -568,7 +568,7 @@
       "close": 67.23,
       "prev_close": 67.31,
       "change_pct": -0.12,
-      "volume": 2525584,
+      "volume": 2526600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -581,7 +581,7 @@
       "close": 140.14,
       "prev_close": 137.26,
       "change_pct": 2.1,
-      "volume": 1208959,
+      "volume": 1212100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -594,7 +594,7 @@
       "close": 201.15,
       "prev_close": 198.88,
       "change_pct": 1.14,
-      "volume": 9288672,
+      "volume": 10217000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -607,7 +607,7 @@
       "close": 287.73,
       "prev_close": 288.19,
       "change_pct": -0.16,
-      "volume": 1059835,
+      "volume": 1124100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -620,7 +620,7 @@
       "close": 312.18,
       "prev_close": 315.77,
       "change_pct": -1.14,
-      "volume": 446862,
+      "volume": 453200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -633,7 +633,7 @@
       "close": 22.89,
       "prev_close": 23.05,
       "change_pct": -0.69,
-      "volume": 37147815,
+      "volume": 39326100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -646,7 +646,7 @@
       "close": 173.21,
       "prev_close": 172.11,
       "change_pct": 0.64,
-      "volume": 981443,
+      "volume": 986500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -659,7 +659,7 @@
       "close": 237.1,
       "prev_close": 246.87,
       "change_pct": -3.96,
-      "volume": 1983806,
+      "volume": 2084400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -672,7 +672,7 @@
       "close": 315.21,
       "prev_close": 317.16,
       "change_pct": -0.61,
-      "volume": 1418178,
+      "volume": 1418400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -685,7 +685,7 @@
       "close": 3156.61,
       "prev_close": 3175.13,
       "change_pct": -0.58,
-      "volume": 119205,
+      "volume": 123200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -698,7 +698,7 @@
       "close": 185.55,
       "prev_close": 185.15,
       "change_pct": 0.22,
-      "volume": 419068,
+      "volume": 419100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -711,7 +711,7 @@
       "close": 360.56,
       "prev_close": 354.95,
       "change_pct": 1.58,
-      "volume": 1481356,
+      "volume": 1484000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -724,7 +724,7 @@
       "close": 49.41,
       "prev_close": 49.2,
       "change_pct": 0.43,
-      "volume": 4642578,
+      "volume": 4698500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -737,7 +737,7 @@
       "close": 66.45,
       "prev_close": 66.39,
       "change_pct": 0.09,
-      "volume": 1380852,
+      "volume": 1538800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -750,7 +750,7 @@
       "close": 47.49,
       "prev_close": 48.5,
       "change_pct": -2.08,
-      "volume": 39318229,
+      "volume": 39736000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -763,7 +763,7 @@
       "close": 25.99,
       "prev_close": 25.8,
       "change_pct": 0.74,
-      "volume": 6299119,
+      "volume": 6299400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -776,7 +776,7 @@
       "close": 215.12,
       "prev_close": 215.85,
       "change_pct": -0.34,
-      "volume": 1113478,
+      "volume": 1113500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -789,7 +789,7 @@
       "close": 574.46,
       "prev_close": 575.96,
       "change_pct": -0.26,
-      "volume": 3443595,
+      "volume": 3562900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -802,7 +802,7 @@
       "close": 104.43,
       "prev_close": 103.82,
       "change_pct": 0.59,
-      "volume": 2236802,
+      "volume": 2243900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -815,8 +815,8 @@
       "close": 72.99,
       "prev_close": 72.99,
       "change_pct": 0.0,
-      "volume": 0,
-      "last_date": "2026-12-02",
+      "volume": 6610732,
+      "last_date": "2026-12-01",
       "market_cap": 0,
       "currency": "USD"
     },
@@ -828,7 +828,7 @@
       "close": 308.25,
       "prev_close": 259.67,
       "change_pct": 18.71,
-      "volume": 5833097,
+      "volume": 5835400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -841,7 +841,7 @@
       "close": 1158.36,
       "prev_close": 1167.61,
       "change_pct": -0.79,
-      "volume": 706510,
+      "volume": 725600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -854,7 +854,7 @@
       "close": 124.05,
       "prev_close": 122.49,
       "change_pct": 1.27,
-      "volume": 3160254,
+      "volume": 3433300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -867,7 +867,7 @@
       "close": 78.12,
       "prev_close": 79.81,
       "change_pct": -2.12,
-      "volume": 8616595,
+      "volume": 8771900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -880,7 +880,7 @@
       "close": 227.18,
       "prev_close": 225.79,
       "change_pct": 0.62,
-      "volume": 12846478,
+      "volume": 12956800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -893,7 +893,7 @@
       "close": 147.99,
       "prev_close": 150.37,
       "change_pct": -1.58,
-      "volume": 2140259,
+      "volume": 2146200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -906,7 +906,7 @@
       "close": 173.57,
       "prev_close": 172.9,
       "change_pct": 0.39,
-      "volume": 5687970,
+      "volume": 5795600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -919,7 +919,7 @@
       "close": 147.92,
       "prev_close": 151.4,
       "change_pct": -2.3,
-      "volume": 5305790,
+      "volume": 5351200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -932,7 +932,7 @@
       "close": 44.1,
       "prev_close": 44.09,
       "change_pct": 0.02,
-      "volume": 14330787,
+      "volume": 14544100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -945,7 +945,7 @@
       "close": 63.13,
       "prev_close": 63.08,
       "change_pct": 0.08,
-      "volume": 8365167,
+      "volume": 8774800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -958,7 +958,7 @@
       "close": 344.08,
       "prev_close": 340.36,
       "change_pct": 1.09,
-      "volume": 15484647,
+      "volume": 16518900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -971,7 +971,7 @@
       "close": 178.93,
       "prev_close": 182.14,
       "change_pct": -1.76,
-      "volume": 1416139,
+      "volume": 1630100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -984,7 +984,7 @@
       "close": 75.61,
       "prev_close": 76.61,
       "change_pct": -1.31,
-      "volume": 2114347,
+      "volume": 2114400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -997,7 +997,7 @@
       "close": 29.61,
       "prev_close": 29.11,
       "change_pct": 1.72,
-      "volume": 5322462,
+      "volume": 5322600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1010,7 +1010,7 @@
       "close": 92.63,
       "prev_close": 92.74,
       "change_pct": -0.12,
-      "volume": 1314307,
+      "volume": 1314600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1023,7 +1023,7 @@
       "close": 63.26,
       "prev_close": 63.67,
       "change_pct": -0.64,
-      "volume": 952979,
+      "volume": 968800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1036,7 +1036,7 @@
       "close": 147.75,
       "prev_close": 144.24,
       "change_pct": 2.43,
-      "volume": 2410565,
+      "volume": 2411100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1049,7 +1049,7 @@
       "close": 306.2,
       "prev_close": 307.1,
       "change_pct": -0.29,
-      "volume": 2075951,
+      "volume": 2077700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1062,7 +1062,7 @@
       "close": 98.3,
       "prev_close": 98.5,
       "change_pct": -0.2,
-      "volume": 1327198,
+      "volume": 1327200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1075,7 +1075,7 @@
       "close": 179.46,
       "prev_close": 182.88,
       "change_pct": -1.87,
-      "volume": 3510677,
+      "volume": 3514600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1088,7 +1088,7 @@
       "close": 268.23,
       "prev_close": 268.85,
       "change_pct": -0.23,
-      "volume": 1752272,
+      "volume": 1887900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1101,7 +1101,7 @@
       "close": 29.4,
       "prev_close": 29.2,
       "change_pct": 0.68,
-      "volume": 10801590,
+      "volume": 10813100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1114,7 +1114,7 @@
       "close": 56.44,
       "prev_close": 54.63,
       "change_pct": 3.31,
-      "volume": 5567898,
+      "volume": 5568000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1127,7 +1127,7 @@
       "close": 71.04,
       "prev_close": 72.65,
       "change_pct": -2.22,
-      "volume": 4342108,
+      "volume": 5817000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1140,7 +1140,7 @@
       "close": 710.59,
       "prev_close": 701.86,
       "change_pct": 1.24,
-      "volume": 339540,
+      "volume": 356900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1153,7 +1153,7 @@
       "close": 596.11,
       "prev_close": 586.16,
       "change_pct": 1.7,
-      "volume": 2951198,
+      "volume": 3441400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1166,7 +1166,7 @@
       "close": 369.73,
       "prev_close": 368.84,
       "change_pct": 0.24,
-      "volume": 637864,
+      "volume": 637900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1179,7 +1179,7 @@
       "close": 135.35,
       "prev_close": 136.06,
       "change_pct": -0.52,
-      "volume": 1460199,
+      "volume": 1460200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1192,7 +1192,7 @@
       "close": 181.21,
       "prev_close": 173.3,
       "change_pct": 4.56,
-      "volume": 1483783,
+      "volume": 1483800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1205,7 +1205,7 @@
       "close": 352.2,
       "prev_close": 348.89,
       "change_pct": 0.95,
-      "volume": 934736,
+      "volume": 934700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1218,7 +1218,7 @@
       "close": 64.91,
       "prev_close": 64.65,
       "change_pct": 0.4,
-      "volume": 3917655,
+      "volume": 3918300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1231,7 +1231,7 @@
       "close": 41.79,
       "prev_close": 41.43,
       "change_pct": 0.87,
-      "volume": 5996638,
+      "volume": 5996900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1244,7 +1244,7 @@
       "close": 120.24,
       "prev_close": 121.36,
       "change_pct": -0.92,
-      "volume": 1666053,
+      "volume": 1738700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1257,7 +1257,7 @@
       "close": 359.54,
       "prev_close": 362.55,
       "change_pct": -0.83,
-      "volume": 781274,
+      "volume": 781400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1270,7 +1270,7 @@
       "close": 90.53,
       "prev_close": 92.36,
       "change_pct": -1.98,
-      "volume": 9710902,
+      "volume": 10022400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1283,7 +1283,7 @@
       "close": 150.97,
       "prev_close": 152.3,
       "change_pct": -0.87,
-      "volume": 1572894,
+      "volume": 1572900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1296,7 +1296,7 @@
       "close": 212.33,
       "prev_close": 215.67,
       "change_pct": -1.55,
-      "volume": 4735185,
+      "volume": 5158100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1309,7 +1309,7 @@
       "close": 38.6,
       "prev_close": 38.01,
       "change_pct": 1.55,
-      "volume": 9793219,
+      "volume": 9894900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1322,7 +1322,7 @@
       "close": 373.87,
       "prev_close": 376.83,
       "change_pct": -0.79,
-      "volume": 1262184,
+      "volume": 1263500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1335,7 +1335,7 @@
       "close": 113.48,
       "prev_close": 112.87,
       "change_pct": 0.54,
-      "volume": 2475827,
+      "volume": 2550100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1348,7 +1348,7 @@
       "close": 293.4,
       "prev_close": 291.34,
       "change_pct": 0.71,
-      "volume": 2172885,
+      "volume": 2178800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1361,7 +1361,7 @@
       "close": 269.22,
       "prev_close": 269.59,
       "change_pct": -0.14,
-      "volume": 1237712,
+      "volume": 1580800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1374,7 +1374,7 @@
       "close": 186.57,
       "prev_close": 189.4,
       "change_pct": -1.49,
-      "volume": 472629,
+      "volume": 485200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1387,7 +1387,7 @@
       "close": 218.39,
       "prev_close": 223.65,
       "change_pct": -2.35,
-      "volume": 3687744,
+      "volume": 3688100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1400,7 +1400,7 @@
       "close": 109.06,
       "prev_close": 101.44,
       "change_pct": 7.51,
-      "volume": 32244474,
+      "volume": 34209200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1413,7 +1413,7 @@
       "close": 117.62,
       "prev_close": 119.17,
       "change_pct": -1.3,
-      "volume": 7129481,
+      "volume": 8283400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1426,7 +1426,7 @@
       "close": 59.99,
       "prev_close": 61.38,
       "change_pct": -2.26,
-      "volume": 5064546,
+      "volume": 5069100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1439,7 +1439,7 @@
       "close": 111.99,
       "prev_close": 110.16,
       "change_pct": 1.66,
-      "volume": 2029170,
+      "volume": 2045200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1452,7 +1452,7 @@
       "close": 317.08,
       "prev_close": 323.63,
       "change_pct": -2.02,
-      "volume": 1581642,
+      "volume": 1584300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1465,7 +1465,7 @@
       "close": 70.85,
       "prev_close": 71.06,
       "change_pct": -0.3,
-      "volume": 2816113,
+      "volume": 2816100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1478,7 +1478,7 @@
       "close": 94.85,
       "prev_close": 94.58,
       "change_pct": 0.29,
-      "volume": 14284289,
+      "volume": 14525700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1491,7 +1491,7 @@
       "close": 64.7,
       "prev_close": 63.88,
       "change_pct": 1.28,
-      "volume": 3674978,
+      "volume": 3675400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1504,7 +1504,7 @@
       "close": 270.04,
       "prev_close": 260.64,
       "change_pct": 3.61,
-      "volume": 5788873,
+      "volume": 6076500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1517,7 +1517,7 @@
       "close": 97.38,
       "prev_close": 108.1,
       "change_pct": -9.92,
-      "volume": 24543856,
+      "volume": 25007100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1530,7 +1530,7 @@
       "close": 98.46,
       "prev_close": 98.58,
       "change_pct": -0.12,
-      "volume": 3795925,
+      "volume": 3820500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1543,7 +1543,7 @@
       "close": 24.91,
       "prev_close": 25.29,
       "change_pct": -1.5,
-      "volume": 20539768,
+      "volume": 20552400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1556,7 +1556,7 @@
       "close": 1250.67,
       "prev_close": 1243.49,
       "change_pct": 0.58,
-      "volume": 365310,
+      "volume": 365500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1569,7 +1569,7 @@
       "close": 137.51,
       "prev_close": 140.68,
       "change_pct": -2.25,
-      "volume": 5411401,
+      "volume": 5483600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1582,7 +1582,7 @@
       "close": 120.39,
       "prev_close": 119.38,
       "change_pct": 0.85,
-      "volume": 2181206,
+      "volume": 2193800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1595,7 +1595,7 @@
       "close": 144.61,
       "prev_close": 143.89,
       "change_pct": 0.5,
-      "volume": 1176331,
+      "volume": 1657200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1608,7 +1608,7 @@
       "close": 263.5,
       "prev_close": 261.14,
       "change_pct": 0.9,
-      "volume": 2253870,
+      "volume": 2279800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1621,7 +1621,7 @@
       "close": 57.78,
       "prev_close": 59.54,
       "change_pct": -2.96,
-      "volume": 5975327,
+      "volume": 6007400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1634,7 +1634,7 @@
       "close": 27.77,
       "prev_close": 29.66,
       "change_pct": -6.37,
-      "volume": 14962485,
+      "volume": 14992700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1647,7 +1647,7 @@
       "close": 119.63,
       "prev_close": 115.73,
       "change_pct": 3.37,
-      "volume": 6509299,
+      "volume": 7041100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1660,7 +1660,7 @@
       "close": 463.55,
       "prev_close": 462.97,
       "change_pct": 0.13,
-      "volume": 472078,
+      "volume": 472100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1673,7 +1673,7 @@
       "close": 32.56,
       "prev_close": 32.55,
       "change_pct": 0.03,
-      "volume": 5816430,
+      "volume": 5817200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1686,7 +1686,7 @@
       "close": 1095.26,
       "prev_close": 1090.29,
       "change_pct": 0.46,
-      "volume": 1962423,
+      "volume": 2010600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1699,7 +1699,7 @@
       "close": 96.44,
       "prev_close": 93.86,
       "change_pct": 2.75,
-      "volume": 4331960,
+      "volume": 4403900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1712,7 +1712,7 @@
       "close": 271.62,
       "prev_close": 239.25,
       "change_pct": 13.53,
-      "volume": 22107290,
+      "volume": 23004000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1725,7 +1725,7 @@
       "close": 82.8,
       "prev_close": 83.68,
       "change_pct": -1.05,
-      "volume": 2230512,
+      "volume": 2230800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1738,7 +1738,7 @@
       "close": 52.68,
       "prev_close": 52.58,
       "change_pct": 0.19,
-      "volume": 9197893,
+      "volume": 9736100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1751,7 +1751,7 @@
       "close": 456.51,
       "prev_close": 449.22,
       "change_pct": 1.62,
-      "volume": 1138374,
+      "volume": 1226800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1764,7 +1764,7 @@
       "close": 85.31,
       "prev_close": 84.2,
       "change_pct": 1.32,
-      "volume": 10023986,
+      "volume": 12166400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1777,7 +1777,7 @@
       "close": 228.38,
       "prev_close": 228.68,
       "change_pct": -0.13,
-      "volume": 1526038,
+      "volume": 1671200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1790,7 +1790,7 @@
       "close": 243.98,
       "prev_close": 244.79,
       "change_pct": -0.33,
-      "volume": 721548,
+      "volume": 762400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1803,7 +1803,7 @@
       "close": 190.53,
       "prev_close": 188.0,
       "change_pct": 1.35,
-      "volume": 7470730,
+      "volume": 7664500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1816,7 +1816,7 @@
       "close": 162.8,
       "prev_close": 160.52,
       "change_pct": 1.42,
-      "volume": 529725,
+      "volume": 529700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1829,7 +1829,7 @@
       "close": 80.98,
       "prev_close": 81.45,
       "change_pct": -0.58,
-      "volume": 3739624,
+      "volume": 3874400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1842,7 +1842,7 @@
       "close": 665.79,
       "prev_close": 645.51,
       "change_pct": 3.14,
-      "volume": 1043305,
+      "volume": 1043400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1855,7 +1855,7 @@
       "close": 376.18,
       "prev_close": 357.15,
       "change_pct": 5.33,
-      "volume": 7176039,
+      "volume": 7324300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1868,7 +1868,7 @@
       "close": 84.0,
       "prev_close": 82.71,
       "change_pct": 1.56,
-      "volume": 3957030,
+      "volume": 3965200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1881,7 +1881,7 @@
       "close": 43.42,
       "prev_close": 44.76,
       "change_pct": -2.99,
-      "volume": 11019858,
+      "volume": 11305200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1894,7 +1894,7 @@
       "close": 71.54,
       "prev_close": 85.09,
       "change_pct": -15.92,
-      "volume": 17377458,
+      "volume": 17649700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1907,7 +1907,7 @@
       "close": 181.5,
       "prev_close": 187.77,
       "change_pct": -3.34,
-      "volume": 1536179,
+      "volume": 1536300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1920,7 +1920,7 @@
       "close": 171.25,
       "prev_close": 171.26,
       "change_pct": -0.01,
-      "volume": 1457170,
+      "volume": 1459600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1933,7 +1933,7 @@
       "close": 134.02,
       "prev_close": 133.32,
       "change_pct": 0.53,
-      "volume": 5027227,
+      "volume": 5312600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1946,7 +1946,7 @@
       "close": 148.4,
       "prev_close": 147.69,
       "change_pct": 0.48,
-      "volume": 1792498,
+      "volume": 1820700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1959,7 +1959,7 @@
       "close": 69.83,
       "prev_close": 69.94,
       "change_pct": -0.16,
-      "volume": 4795296,
+      "volume": 5003500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1972,7 +1972,7 @@
       "close": 356.46,
       "prev_close": 351.25,
       "change_pct": 1.48,
-      "volume": 501654,
+      "volume": 545400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1985,7 +1985,7 @@
       "close": 174.53,
       "prev_close": 175.69,
       "change_pct": -0.66,
-      "volume": 2600606,
+      "volume": 3147400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -1998,7 +1998,7 @@
       "close": 211.75,
       "prev_close": 212.16,
       "change_pct": -0.19,
-      "volume": 911471,
+      "volume": 911700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2011,7 +2011,7 @@
       "close": 29.34,
       "prev_close": 29.18,
       "change_pct": 0.55,
-      "volume": 8358325,
+      "volume": 8443600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2024,7 +2024,7 @@
       "close": 147.1,
       "prev_close": 147.73,
       "change_pct": -0.43,
-      "volume": 1587587,
+      "volume": 1602800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2037,7 +2037,7 @@
       "close": 138.73,
       "prev_close": 139.31,
       "change_pct": -0.42,
-      "volume": 908845,
+      "volume": 911900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2050,7 +2050,7 @@
       "close": 131.35,
       "prev_close": 131.31,
       "change_pct": 0.03,
-      "volume": 4446534,
+      "volume": 4543400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2063,7 +2063,7 @@
       "close": 160.27,
       "prev_close": 156.81,
       "change_pct": 2.21,
-      "volume": 858894,
+      "volume": 1173900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2076,7 +2076,7 @@
       "close": 356.01,
       "prev_close": 352.11,
       "change_pct": 1.11,
-      "volume": 1926474,
+      "volume": 1988500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2089,7 +2089,7 @@
       "close": 107.39,
       "prev_close": 109.05,
       "change_pct": -1.52,
-      "volume": 6402062,
+      "volume": 6403000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2102,7 +2102,7 @@
       "close": 93.53,
       "prev_close": 94.87,
       "change_pct": -1.41,
-      "volume": 3808731,
+      "volume": 4343500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2115,7 +2115,7 @@
       "close": 312.3,
       "prev_close": 310.43,
       "change_pct": 0.6,
-      "volume": 827531,
+      "volume": 856800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2128,7 +2128,7 @@
       "close": 64.2,
       "prev_close": 63.53,
       "change_pct": 1.05,
-      "volume": 2362281,
+      "volume": 2393300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2141,7 +2141,7 @@
       "close": 104.96,
       "prev_close": 104.91,
       "change_pct": 0.05,
-      "volume": 3387773,
+      "volume": 3436400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2154,7 +2154,7 @@
       "close": 387.47,
       "prev_close": 384.12,
       "change_pct": 0.87,
-      "volume": 1254918,
+      "volume": 1256500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2167,7 +2167,7 @@
       "close": 691.78,
       "prev_close": 687.0,
       "change_pct": 0.7,
-      "volume": 319334,
+      "volume": 339400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2180,7 +2180,7 @@
       "close": 169.5,
       "prev_close": 167.8,
       "change_pct": 1.01,
-      "volume": 2097645,
+      "volume": 2098500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2193,7 +2193,7 @@
       "close": 110.13,
       "prev_close": 109.67,
       "change_pct": 0.42,
-      "volume": 4141501,
+      "volume": 4141500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2206,7 +2206,7 @@
       "close": 149.75,
       "prev_close": 153.42,
       "change_pct": -2.39,
-      "volume": 2795513,
+      "volume": 2937200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2219,7 +2219,7 @@
       "close": 51.39,
       "prev_close": 52.81,
       "change_pct": -2.69,
-      "volume": 8527711,
+      "volume": 8716800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2232,7 +2232,7 @@
       "close": 177.07,
       "prev_close": 181.09,
       "change_pct": -2.22,
-      "volume": 1236907,
+      "volume": 1292900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2245,7 +2245,7 @@
       "close": 1016.84,
       "prev_close": 1010.13,
       "change_pct": 0.66,
-      "volume": 600743,
+      "volume": 726500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2258,7 +2258,7 @@
       "close": 275.03,
       "prev_close": 277.88,
       "change_pct": -1.03,
-      "volume": 155659,
+      "volume": 155700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2271,7 +2271,7 @@
       "close": 274.04,
       "prev_close": 272.76,
       "change_pct": 0.47,
-      "volume": 447152,
+      "volume": 448900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2284,7 +2284,7 @@
       "close": 116.13,
       "prev_close": 117.72,
       "change_pct": -1.35,
-      "volume": 2501106,
+      "volume": 2501400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2297,7 +2297,7 @@
       "close": 417.15,
       "prev_close": 427.32,
       "change_pct": -2.38,
-      "volume": 462001,
+      "volume": 462000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2310,7 +2310,7 @@
       "close": 88.26,
       "prev_close": 88.18,
       "change_pct": 0.09,
-      "volume": 1549657,
+      "volume": 1549800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2323,7 +2323,7 @@
       "close": 119.32,
       "prev_close": 111.62,
       "change_pct": 6.9,
-      "volume": 3199488,
+      "volume": 3300700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2336,7 +2336,7 @@
       "close": 71.87,
       "prev_close": 72.49,
       "change_pct": -0.86,
-      "volume": 2676033,
+      "volume": 2773200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2349,7 +2349,7 @@
       "close": 46.26,
       "prev_close": 46.12,
       "change_pct": 0.3,
-      "volume": 7827319,
+      "volume": 7985000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2362,7 +2362,7 @@
       "close": 86.09,
       "prev_close": 87.66,
       "change_pct": -1.79,
-      "volume": 2206334,
+      "volume": 2206400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2375,7 +2375,7 @@
       "close": 252.96,
       "prev_close": 254.43,
       "change_pct": -0.58,
-      "volume": 922828,
+      "volume": 924700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2388,7 +2388,7 @@
       "close": 207.94,
       "prev_close": 207.4,
       "change_pct": 0.26,
-      "volume": 1083490,
+      "volume": 1086400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2401,7 +2401,7 @@
       "close": 160.64,
       "prev_close": 159.32,
       "change_pct": 0.83,
-      "volume": 848780,
+      "volume": 1004500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2414,7 +2414,7 @@
       "close": 161.37,
       "prev_close": 163.06,
       "change_pct": -1.04,
-      "volume": 7954414,
+      "volume": 10185300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2427,7 +2427,7 @@
       "close": 391.9,
       "prev_close": 331.72,
       "change_pct": 18.14,
-      "volume": 2847253,
+      "volume": 2852500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2440,7 +2440,7 @@
       "close": 324.19,
       "prev_close": 329.48,
       "change_pct": -1.61,
-      "volume": 427865,
+      "volume": 428000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2453,7 +2453,7 @@
       "close": 663.2,
       "prev_close": 684.55,
       "change_pct": -3.12,
-      "volume": 818956,
+      "volume": 820400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2466,7 +2466,7 @@
       "close": 53.61,
       "prev_close": 53.26,
       "change_pct": 0.66,
-      "volume": 4503419,
+      "volume": 4504000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2479,7 +2479,7 @@
       "close": 112.38,
       "prev_close": 112.36,
       "change_pct": 0.02,
-      "volume": 769489,
+      "volume": 848300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2492,7 +2492,7 @@
       "close": 324.91,
       "prev_close": 323.99,
       "change_pct": 0.28,
-      "volume": 1179411,
+      "volume": 1204200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2505,7 +2505,7 @@
       "close": 133.05,
       "prev_close": 131.22,
       "change_pct": 1.39,
-      "volume": 948573,
+      "volume": 1003200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2518,7 +2518,7 @@
       "close": 260.63,
       "prev_close": 259.83,
       "change_pct": 0.31,
-      "volume": 800583,
+      "volume": 801200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2531,7 +2531,7 @@
       "close": 26.13,
       "prev_close": 26.91,
       "change_pct": -2.9,
-      "volume": 9696236,
+      "volume": 10173300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2544,7 +2544,7 @@
       "close": 49.77,
       "prev_close": 50.8,
       "change_pct": -2.03,
-      "volume": 9626113,
+      "volume": 9628900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2557,7 +2557,7 @@
       "close": 153.22,
       "prev_close": 151.82,
       "change_pct": 0.92,
-      "volume": 2028971,
+      "volume": 2073500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2570,7 +2570,7 @@
       "close": 47.19,
       "prev_close": 47.12,
       "change_pct": 0.15,
-      "volume": 4604395,
+      "volume": 4645400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2583,7 +2583,7 @@
       "close": 55.14,
       "prev_close": 57.2,
       "change_pct": -3.6,
-      "volume": 9616809,
+      "volume": 9625200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2596,7 +2596,7 @@
       "close": 80.14,
       "prev_close": 79.05,
       "change_pct": 1.38,
-      "volume": 4393310,
+      "volume": 4399700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2609,7 +2609,7 @@
       "close": 11.32,
       "prev_close": 11.47,
       "change_pct": -1.31,
-      "volume": 62885377,
+      "volume": 66261800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2622,7 +2622,7 @@
       "close": 164.58,
       "prev_close": 147.84,
       "change_pct": 11.32,
-      "volume": 10476032,
+      "volume": 10555400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2635,7 +2635,7 @@
       "close": 68.0,
       "prev_close": 67.93,
       "change_pct": 0.1,
-      "volume": 2008606,
+      "volume": 2009000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2648,7 +2648,7 @@
       "close": 67.13,
       "prev_close": 67.99,
       "change_pct": -1.26,
-      "volume": 2822117,
+      "volume": 3766200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2661,7 +2661,7 @@
       "close": 60.14,
       "prev_close": 60.91,
       "change_pct": -1.26,
-      "volume": 961392,
+      "volume": 1201400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2674,7 +2674,7 @@
       "close": 34.7,
       "prev_close": 34.7,
       "change_pct": 0.0,
-      "volume": 2513682,
+      "volume": 2513800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2687,7 +2687,7 @@
       "close": 53.82,
       "prev_close": 53.09,
       "change_pct": 1.38,
-      "volume": 10071030,
+      "volume": 10268900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2700,7 +2700,7 @@
       "close": 289.22,
       "prev_close": 286.36,
       "change_pct": 1.0,
-      "volume": 607796,
+      "volume": 607800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2713,7 +2713,7 @@
       "close": 185.0,
       "prev_close": 183.4,
       "change_pct": 0.87,
-      "volume": 819080,
+      "volume": 819200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2726,7 +2726,7 @@
       "close": 339.54,
       "prev_close": 338.16,
       "change_pct": 0.41,
-      "volume": 4586912,
+      "volume": 5106000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2739,7 +2739,7 @@
       "close": 82.72,
       "prev_close": 83.32,
       "change_pct": -0.72,
-      "volume": 2529175,
+      "volume": 2530800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2752,7 +2752,7 @@
       "close": 841.39,
       "prev_close": 819.28,
       "change_pct": 2.7,
-      "volume": 2799402,
+      "volume": 2807900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2765,7 +2765,7 @@
       "close": 31.32,
       "prev_close": 31.45,
       "change_pct": -0.41,
-      "volume": 8717011,
+      "volume": 8720600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2778,7 +2778,7 @@
       "close": 234.77,
       "prev_close": 229.94,
       "change_pct": 2.1,
-      "volume": 598362,
+      "volume": 598800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2791,7 +2791,7 @@
       "close": 374.17,
       "prev_close": 371.48,
       "change_pct": 0.72,
-      "volume": 927710,
+      "volume": 947100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2804,7 +2804,7 @@
       "close": 33.33,
       "prev_close": 33.73,
       "change_pct": -1.19,
-      "volume": 9779076,
+      "volume": 9823700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2817,7 +2817,7 @@
       "close": 81.58,
       "prev_close": 81.86,
       "change_pct": -0.34,
-      "volume": 4886532,
+      "volume": 4914200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2830,7 +2830,7 @@
       "close": 122.84,
       "prev_close": 122.0,
       "change_pct": 0.69,
-      "volume": 1406442,
+      "volume": 1406600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2843,7 +2843,7 @@
       "close": 171.8,
       "prev_close": 174.21,
       "change_pct": -1.38,
-      "volume": 5086232,
+      "volume": 5237400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2856,7 +2856,7 @@
       "close": 95.59,
       "prev_close": 95.34,
       "change_pct": 0.26,
-      "volume": 1949028,
+      "volume": 1949000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2869,7 +2869,7 @@
       "close": 154.05,
       "prev_close": 152.82,
       "change_pct": 0.8,
-      "volume": 810443,
+      "volume": 810900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2882,7 +2882,7 @@
       "close": 98.15,
       "prev_close": 103.3,
       "change_pct": -4.99,
-      "volume": 1874450,
+      "volume": 1874700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2895,7 +2895,7 @@
       "close": 842.57,
       "prev_close": 846.95,
       "change_pct": -0.52,
-      "volume": 1659516,
+      "volume": 1785500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2908,7 +2908,7 @@
       "close": 31.57,
       "prev_close": 32.26,
       "change_pct": -2.14,
-      "volume": 7026897,
+      "volume": 7114900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2921,7 +2921,7 @@
       "close": 134.15,
       "prev_close": 136.62,
       "change_pct": -1.81,
-      "volume": 1339150,
+      "volume": 1675800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2934,7 +2934,7 @@
       "close": 111.86,
       "prev_close": 113.0,
       "change_pct": -1.01,
-      "volume": 1604124,
+      "volume": 1614700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2947,7 +2947,7 @@
       "close": 461.93,
       "prev_close": 456.92,
       "change_pct": 1.1,
-      "volume": 1002406,
+      "volume": 1002500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2960,7 +2960,7 @@
       "close": 20.55,
       "prev_close": 20.51,
       "change_pct": 0.2,
-      "volume": 4885644,
+      "volume": 5959800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2973,7 +2973,7 @@
       "close": 83.95,
       "prev_close": 83.94,
       "change_pct": 0.01,
-      "volume": 1330295,
+      "volume": 1330400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2986,7 +2986,7 @@
       "close": 176.96,
       "prev_close": 177.96,
       "change_pct": -0.56,
-      "volume": 3764705,
+      "volume": 3773100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -2999,7 +2999,7 @@
       "close": 48.01,
       "prev_close": 46.13,
       "change_pct": 4.08,
-      "volume": 17741243,
+      "volume": 19021800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3012,7 +3012,7 @@
       "close": 368.93,
       "prev_close": 373.59,
       "change_pct": -1.25,
-      "volume": 1630548,
+      "volume": 1855100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3025,7 +3025,7 @@
       "close": 354.87,
       "prev_close": 356.33,
       "change_pct": -0.41,
-      "volume": 2812482,
+      "volume": 3184300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3038,7 +3038,7 @@
       "close": 172.26,
       "prev_close": 166.8,
       "change_pct": 3.27,
-      "volume": 2417275,
+      "volume": 2536700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3051,7 +3051,7 @@
       "close": 237.32,
       "prev_close": 236.28,
       "change_pct": 0.44,
-      "volume": 2836821,
+      "volume": 3163600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3064,7 +3064,7 @@
       "close": 19.51,
       "prev_close": 22.07,
       "change_pct": -11.6,
-      "volume": 22416102,
+      "volume": 22480200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3076,8 +3076,8 @@
       "sector": "Real Estate",
       "close": 25.66,
       "prev_close": 25.59,
-      "change_pct": 0.25,
-      "volume": 7323019,
+      "change_pct": 0.27,
+      "volume": 7866600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3090,7 +3090,7 @@
       "close": 231.35,
       "prev_close": 227.93,
       "change_pct": 1.5,
-      "volume": 2004653,
+      "volume": 2063100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3103,7 +3103,7 @@
       "close": 31.54,
       "prev_close": 31.78,
       "change_pct": -0.76,
-      "volume": 13757451,
+      "volume": 13762300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3129,7 +3129,7 @@
       "close": 431.75,
       "prev_close": 432.21,
       "change_pct": -0.11,
-      "volume": 1346845,
+      "volume": 1662500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3142,7 +3142,7 @@
       "close": 14.34,
       "prev_close": 14.67,
       "change_pct": -2.25,
-      "volume": 20808519,
+      "volume": 20808900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3155,7 +3155,7 @@
       "close": 311.08,
       "prev_close": 306.52,
       "change_pct": 1.49,
-      "volume": 336120,
+      "volume": 336200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3168,7 +3168,7 @@
       "close": 274.67,
       "prev_close": 252.66,
       "change_pct": 8.71,
-      "volume": 13397028,
+      "volume": 13605300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3181,7 +3181,7 @@
       "close": 238.72,
       "prev_close": 237.75,
       "change_pct": 0.41,
-      "volume": 615990,
+      "volume": 616000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3191,10 +3191,10 @@
       "wiki_ticker": "IDXX",
       "name": "Idexx Laboratories",
       "sector": "Health Care",
-      "close": 712.04,
+      "close": 712.05,
       "prev_close": 720.92,
       "change_pct": -1.23,
-      "volume": 500549,
+      "volume": 501200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3207,7 +3207,7 @@
       "close": 285.65,
       "prev_close": 284.52,
       "change_pct": 0.4,
-      "volume": 1022888,
+      "volume": 1045600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3220,7 +3220,7 @@
       "close": 217.69,
       "prev_close": 215.53,
       "change_pct": 1.0,
-      "volume": 1636663,
+      "volume": 1640600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3233,7 +3233,7 @@
       "close": 117.36,
       "prev_close": 116.41,
       "change_pct": 0.82,
-      "volume": 1721012,
+      "volume": 1738800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3246,7 +3246,7 @@
       "close": 88.47,
       "prev_close": 88.08,
       "change_pct": 0.44,
-      "volume": 3833727,
+      "volume": 3833800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3259,7 +3259,7 @@
       "close": 132.13,
       "prev_close": 134.78,
       "change_pct": -1.97,
-      "volume": 1801929,
+      "volume": 1882000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3272,7 +3272,7 @@
       "close": 63.06,
       "prev_close": 60.5,
       "change_pct": 4.23,
-      "volume": 99854748,
+      "volume": 100819300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3285,7 +3285,7 @@
       "close": 77.15,
       "prev_close": 76.61,
       "change_pct": 0.7,
-      "volume": 3796171,
+      "volume": 3800600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3298,7 +3298,7 @@
       "close": 176.66,
       "prev_close": 179.86,
       "change_pct": -1.78,
-      "volume": 3560173,
+      "volume": 3560200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3311,7 +3311,7 @@
       "close": 84.87,
       "prev_close": 84.1,
       "change_pct": 0.92,
-      "volume": 1279179,
+      "volume": 1294200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3324,7 +3324,7 @@
       "close": 32.17,
       "prev_close": 31.3,
       "change_pct": 2.78,
-      "volume": 7520026,
+      "volume": 7568700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3337,7 +3337,7 @@
       "close": 272.51,
       "prev_close": 276.53,
       "change_pct": -1.45,
-      "volume": 3513088,
+      "volume": 3557900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3350,7 +3350,7 @@
       "close": 419.0,
       "prev_close": 420.49,
       "change_pct": -0.35,
-      "volume": 1556766,
+      "volume": 1559600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3363,7 +3363,7 @@
       "close": 29.36,
       "prev_close": 29.34,
       "change_pct": 0.07,
-      "volume": 4543649,
+      "volume": 5306200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3376,7 +3376,7 @@
       "close": 27.55,
       "prev_close": 27.96,
       "change_pct": -1.47,
-      "volume": 5160593,
+      "volume": 5160800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3389,7 +3389,7 @@
       "close": 260.73,
       "prev_close": 261.15,
       "change_pct": -0.16,
-      "volume": 1275953,
+      "volume": 1321700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3402,7 +3402,7 @@
       "close": 106.81,
       "prev_close": 107.25,
       "change_pct": -0.41,
-      "volume": 1514868,
+      "volume": 1770700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3415,7 +3415,7 @@
       "close": 238.93,
       "prev_close": 237.5,
       "change_pct": 0.6,
-      "volume": 1006964,
+      "volume": 1009800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3428,7 +3428,7 @@
       "close": 257.75,
       "prev_close": 256.06,
       "change_pct": 0.66,
-      "volume": 734265,
+      "volume": 736400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3441,7 +3441,7 @@
       "close": 172.65,
       "prev_close": 180.72,
       "change_pct": -4.47,
-      "volume": 1049299,
+      "volume": 1075300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3454,7 +3454,7 @@
       "close": 154.18,
       "prev_close": 151.91,
       "change_pct": 1.49,
-      "volume": 721668,
+      "volume": 737500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3467,7 +3467,7 @@
       "close": 264.38,
       "prev_close": 267.53,
       "change_pct": -1.18,
-      "volume": 5730197,
+      "volume": 5773200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3480,7 +3480,7 @@
       "close": 147.64,
       "prev_close": 143.73,
       "change_pct": 2.72,
-      "volume": 3607572,
+      "volume": 3609900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3493,7 +3493,7 @@
       "close": 320.91,
       "prev_close": 325.1,
       "change_pct": -1.29,
-      "volume": 5722812,
+      "volume": 6145900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3506,7 +3506,7 @@
       "close": 34.99,
       "prev_close": 35.12,
       "change_pct": -0.37,
-      "volume": 19620130,
+      "volume": 20694000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3519,7 +3519,7 @@
       "close": 19.47,
       "prev_close": 19.96,
       "change_pct": -2.45,
-      "volume": 17639766,
+      "volume": 18288000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3532,7 +3532,7 @@
       "close": 303.03,
       "prev_close": 298.87,
       "change_pct": 1.39,
-      "volume": 1207378,
+      "volume": 1242500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3545,7 +3545,7 @@
       "close": 109.56,
       "prev_close": 109.27,
       "change_pct": 0.27,
-      "volume": 4382018,
+      "volume": 4385200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3558,7 +3558,7 @@
       "close": 25.4,
       "prev_close": 25.38,
       "change_pct": 0.08,
-      "volume": 6235979,
+      "volume": 6254300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3571,7 +3571,7 @@
       "close": 33.11,
       "prev_close": 33.5,
       "change_pct": -1.16,
-      "volume": 11887314,
+      "volume": 13106200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3584,7 +3584,7 @@
       "close": 96.76,
       "prev_close": 96.16,
       "change_pct": 0.62,
-      "volume": 3347940,
+      "volume": 4856000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3597,7 +3597,7 @@
       "close": 154.29,
       "prev_close": 146.96,
       "change_pct": 4.99,
-      "volume": 8466092,
+      "volume": 8612200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3610,7 +3610,7 @@
       "close": 25.45,
       "prev_close": 25.55,
       "change_pct": -0.39,
-      "volume": 17518242,
+      "volume": 17958200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3623,7 +3623,7 @@
       "close": 67.75,
       "prev_close": 66.94,
       "change_pct": 1.21,
-      "volume": 10950227,
+      "volume": 10956700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3636,7 +3636,7 @@
       "close": 269.82,
       "prev_close": 266.46,
       "change_pct": 1.26,
-      "volume": 921531,
+      "volume": 921600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3649,7 +3649,7 @@
       "close": 376.57,
       "prev_close": 381.01,
       "change_pct": -1.17,
-      "volume": 577251,
+      "volume": 586200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3662,7 +3662,7 @@
       "close": 210.94,
       "prev_close": 199.11,
       "change_pct": 5.94,
-      "volume": 11021711,
+      "volume": 11731500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3675,7 +3675,7 @@
       "close": 35.59,
       "prev_close": 36.38,
       "change_pct": -2.17,
-      "volume": 7973917,
+      "volume": 8011000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3688,7 +3688,7 @@
       "close": 140.83,
       "prev_close": 131.98,
       "change_pct": 6.71,
-      "volume": 1221393,
+      "volume": 1232900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3701,7 +3701,7 @@
       "close": 78.92,
       "prev_close": 79.51,
       "change_pct": -0.74,
-      "volume": 3360660,
+      "volume": 3379500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3714,7 +3714,7 @@
       "close": 363.15,
       "prev_close": 354.27,
       "change_pct": 2.51,
-      "volume": 893641,
+      "volume": 920800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3727,7 +3727,7 @@
       "close": 1390.95,
       "prev_close": 1410.55,
       "change_pct": -1.39,
-      "volume": 2378415,
+      "volume": 2649500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3740,7 +3740,7 @@
       "close": 528.14,
       "prev_close": 523.16,
       "change_pct": 0.95,
-      "volume": 1675606,
+      "volume": 1915100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3753,7 +3753,7 @@
       "close": 189.4,
       "prev_close": 190.51,
       "change_pct": -0.58,
-      "volume": 1701638,
+      "volume": 1918000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3766,7 +3766,7 @@
       "close": 618.28,
       "prev_close": 606.65,
       "change_pct": 1.92,
-      "volume": 1311207,
+      "volume": 1425600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3779,7 +3779,7 @@
       "close": 108.13,
       "prev_close": 109.21,
       "change_pct": -0.99,
-      "volume": 1090622,
+      "volume": 1090600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3792,7 +3792,7 @@
       "close": 238.08,
       "prev_close": 236.47,
       "change_pct": 0.68,
-      "volume": 2051485,
+      "volume": 2238500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3805,7 +3805,7 @@
       "close": 103.14,
       "prev_close": 103.91,
       "change_pct": -0.74,
-      "volume": 2192603,
+      "volume": 2198700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3818,7 +3818,7 @@
       "close": 612.64,
       "prev_close": 587.32,
       "change_pct": 4.31,
-      "volume": 4026765,
+      "volume": 4128200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3831,7 +3831,7 @@
       "close": 55.11,
       "prev_close": 55.7,
       "change_pct": -1.06,
-      "volume": 4883695,
+      "volume": 5030600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3844,7 +3844,7 @@
       "close": 208.37,
       "prev_close": 211.74,
       "change_pct": -1.59,
-      "volume": 1074161,
+      "volume": 1074200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3857,7 +3857,7 @@
       "close": 375.78,
       "prev_close": 378.74,
       "change_pct": -0.78,
-      "volume": 1563896,
+      "volume": 1575600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3870,7 +3870,7 @@
       "close": 424.05,
       "prev_close": 427.16,
       "change_pct": -0.73,
-      "volume": 974047,
+      "volume": 974100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3883,7 +3883,7 @@
       "close": 213.47,
       "prev_close": 214.41,
       "change_pct": -0.44,
-      "volume": 1684584,
+      "volume": 1774900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3896,7 +3896,7 @@
       "close": 561.14,
       "prev_close": 541.6,
       "change_pct": 3.61,
-      "volume": 1028669,
+      "volume": 1059900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3909,7 +3909,7 @@
       "close": 161.45,
       "prev_close": 153.92,
       "change_pct": 4.89,
-      "volume": 35691316,
+      "volume": 35934900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3922,7 +3922,7 @@
       "close": 87.01,
       "prev_close": 86.37,
       "change_pct": 0.74,
-      "volume": 1809270,
+      "volume": 1809300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3935,7 +3935,7 @@
       "close": 666.83,
       "prev_close": 672.19,
       "change_pct": -0.8,
-      "volume": 2404979,
+      "volume": 2412600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3948,7 +3948,7 @@
       "close": 48.37,
       "prev_close": 48.06,
       "change_pct": 0.65,
-      "volume": 3665185,
+      "volume": 3723600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3961,7 +3961,7 @@
       "close": 281.0,
       "prev_close": 278.6,
       "change_pct": 0.86,
-      "volume": 4040873,
+      "volume": 4972200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3974,7 +3974,7 @@
       "close": 1054.86,
       "prev_close": 1055.26,
       "change_pct": -0.04,
-      "volume": 643808,
+      "volume": 769200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -3987,7 +3987,7 @@
       "close": 92.97,
       "prev_close": 94.56,
       "change_pct": -1.68,
-      "volume": 8716211,
+      "volume": 9030000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4000,7 +4000,7 @@
       "close": 142.75,
       "prev_close": 142.72,
       "change_pct": 0.02,
-      "volume": 6507160,
+      "volume": 7395800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4013,7 +4013,7 @@
       "close": 627.51,
       "prev_close": 646.3,
       "change_pct": -2.91,
-      "volume": 9968489,
+      "volume": 10486500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4026,7 +4026,7 @@
       "close": 99.48,
       "prev_close": 100.92,
       "change_pct": -1.43,
-      "volume": 3468805,
+      "volume": 3699900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4039,7 +4039,7 @@
       "close": 1697.7,
       "prev_close": 1692.98,
       "change_pct": 0.28,
-      "volume": 127997,
+      "volume": 136000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4052,7 +4052,7 @@
       "close": 33.46,
       "prev_close": 33.42,
       "change_pct": 0.12,
-      "volume": 3119559,
+      "volume": 3119600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4062,10 +4062,10 @@
       "wiki_ticker": "MCHP",
       "name": "Microchip Technology",
       "sector": "Information Technology",
-      "close": 66.83,
+      "close": 66.84,
       "prev_close": 61.83,
-      "change_pct": 8.09,
-      "volume": 15068916,
+      "change_pct": 8.1,
+      "volume": 15124300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4078,7 +4078,7 @@
       "close": 761.1,
       "prev_close": 719.51,
       "change_pct": 5.78,
-      "volume": 33971641,
+      "volume": 34572600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4091,7 +4091,7 @@
       "close": 467.11,
       "prev_close": 476.54,
       "change_pct": -1.98,
-      "volume": 19986013,
+      "volume": 20373000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4104,7 +4104,7 @@
       "close": 117.4,
       "prev_close": 117.01,
       "change_pct": 0.33,
-      "volume": 1068710,
+      "volume": 1068700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4117,7 +4117,7 @@
       "close": 245.96,
       "prev_close": 252.67,
       "change_pct": -2.66,
-      "volume": 8275960,
+      "volume": 8310500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4130,7 +4130,7 @@
       "close": 66.46,
       "prev_close": 66.96,
       "change_pct": -0.75,
-      "volume": 8059082,
+      "volume": 8165600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4143,7 +4143,7 @@
       "close": 1458.09,
       "prev_close": 1371.6,
       "change_pct": 6.31,
-      "volume": 734957,
+      "volume": 745200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4156,7 +4156,7 @@
       "close": 43.76,
       "prev_close": 43.67,
       "change_pct": 0.21,
-      "volume": 9839173,
+      "volume": 9845000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4169,7 +4169,7 @@
       "close": 484.27,
       "prev_close": 487.92,
       "change_pct": -0.75,
-      "volume": 611495,
+      "volume": 629200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4182,7 +4182,7 @@
       "close": 173.73,
       "prev_close": 174.79,
       "change_pct": -0.61,
-      "volume": 4211727,
+      "volume": 4408900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4195,7 +4195,7 @@
       "close": 21.88,
       "prev_close": 21.88,
       "change_pct": 0.0,
-      "volume": 6828901,
+      "volume": 6834800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4208,7 +4208,7 @@
       "close": 565.67,
       "prev_close": 560.12,
       "change_pct": 0.99,
-      "volume": 812452,
+      "volume": 812500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4221,7 +4221,7 @@
       "close": 656.21,
       "prev_close": 667.9,
       "change_pct": -1.75,
-      "volume": 654358,
+      "volume": 654500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4234,7 +4234,7 @@
       "close": 111.58,
       "prev_close": 112.85,
       "change_pct": -1.13,
-      "volume": 3090125,
+      "volume": 3090700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4247,7 +4247,7 @@
       "close": 175.19,
       "prev_close": 167.55,
       "change_pct": 4.56,
-      "volume": 3663211,
+      "volume": 3664600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4260,7 +4260,7 @@
       "close": 59.78,
       "prev_close": 60.2,
       "change_pct": -0.7,
-      "volume": 32766943,
+      "volume": 32909800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4273,7 +4273,7 @@
       "close": 110.84,
       "prev_close": 108.26,
       "change_pct": 2.38,
-      "volume": 6592212,
+      "volume": 7345500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4286,7 +4286,7 @@
       "close": 25.83,
       "prev_close": 25.96,
       "change_pct": -0.5,
-      "volume": 2838019,
+      "volume": 2897600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4299,7 +4299,7 @@
       "close": 28.91,
       "prev_close": 28.79,
       "change_pct": 0.42,
-      "volume": 942604,
+      "volume": 942600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4312,7 +4312,7 @@
       "close": 87.44,
       "prev_close": 87.47,
       "change_pct": -0.03,
-      "volume": 9019854,
+      "volume": 9146300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4325,7 +4325,7 @@
       "close": 36.07,
       "prev_close": 35.46,
       "change_pct": 1.72,
-      "volume": 20260562,
+      "volume": 22478500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4338,7 +4338,7 @@
       "close": 44.81,
       "prev_close": 45.08,
       "change_pct": -0.6,
-      "volume": 5451883,
+      "volume": 5519200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4351,7 +4351,7 @@
       "close": 338.59,
       "prev_close": 333.67,
       "change_pct": 1.47,
-      "volume": 302323,
+      "volume": 320500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4364,7 +4364,7 @@
       "close": 338.2,
       "prev_close": 338.26,
       "change_pct": -0.02,
-      "volume": 886615,
+      "volume": 886600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4377,7 +4377,7 @@
       "close": 170.37,
       "prev_close": 172.58,
       "change_pct": -1.28,
-      "volume": 877971,
+      "volume": 985400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4390,7 +4390,7 @@
       "close": 585.63,
       "prev_close": 565.61,
       "change_pct": 3.54,
-      "volume": 970014,
+      "volume": 970300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4403,7 +4403,7 @@
       "close": 19.14,
       "prev_close": 19.15,
       "change_pct": -0.05,
-      "volume": 14206784,
+      "volume": 14217100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4416,7 +4416,7 @@
       "close": 102.9,
       "prev_close": 101.78,
       "change_pct": 1.1,
-      "volume": 4152279,
+      "volume": 4355100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4429,7 +4429,7 @@
       "close": 262.9,
       "prev_close": 258.73,
       "change_pct": 1.61,
-      "volume": 1034064,
+      "volume": 1047900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4442,7 +4442,7 @@
       "close": 150.57,
       "prev_close": 151.72,
       "change_pct": -0.76,
-      "volume": 260536421,
+      "volume": 264097100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4455,7 +4455,7 @@
       "close": 5646.67,
       "prev_close": 5714.29,
       "change_pct": -1.18,
-      "volume": 37536,
+      "volume": 39300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4468,7 +4468,7 @@
       "close": 286.82,
       "prev_close": 263.51,
       "change_pct": 8.85,
-      "volume": 5188953,
+      "volume": 5227400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4481,7 +4481,7 @@
       "close": 90.85,
       "prev_close": 93.08,
       "change_pct": -2.4,
-      "volume": 5685353,
+      "volume": 5686300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4494,7 +4494,7 @@
       "close": 55.0,
       "prev_close": 56.08,
       "change_pct": -1.93,
-      "volume": 5515364,
+      "volume": 5958700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4507,7 +4507,7 @@
       "close": 232.17,
       "prev_close": 210.34,
       "change_pct": 10.38,
-      "volume": 6003747,
+      "volume": 6010700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4520,7 +4520,7 @@
       "close": 185.43,
       "prev_close": 184.07,
       "change_pct": 0.74,
-      "volume": 1943400,
+      "volume": 2069000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4533,7 +4533,7 @@
       "close": 92.27,
       "prev_close": 93.04,
       "change_pct": -0.83,
-      "volume": 1207415,
+      "volume": 1207700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4546,7 +4546,7 @@
       "close": 71.55,
       "prev_close": 69.76,
       "change_pct": 2.57,
-      "volume": 8338819,
+      "volume": 8844000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4559,7 +4559,7 @@
       "close": 90.63,
       "prev_close": 91.35,
       "change_pct": -0.79,
-      "volume": 2240321,
+      "volume": 2460200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4572,7 +4572,7 @@
       "close": 107.69,
       "prev_close": 107.19,
       "change_pct": 0.47,
-      "volume": 25646432,
+      "volume": 26789900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4585,7 +4585,7 @@
       "close": 78.42,
       "prev_close": 78.88,
       "change_pct": -0.58,
-      "volume": 2546213,
+      "volume": 2546200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4598,7 +4598,7 @@
       "close": 113.11,
       "prev_close": 109.18,
       "change_pct": 3.6,
-      "volume": 3266539,
+      "volume": 3379900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4611,7 +4611,7 @@
       "close": 245.87,
       "prev_close": 243.09,
       "change_pct": 1.14,
-      "volume": 629200,
+      "volume": 638900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4624,7 +4624,7 @@
       "close": 181.77,
       "prev_close": 183.84,
       "change_pct": -1.13,
-      "volume": 15221167,
+      "volume": 15373000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4637,7 +4637,7 @@
       "close": 461.91,
       "prev_close": 404.58,
       "change_pct": 14.17,
-      "volume": 19425857,
+      "volume": 20013300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4650,7 +4650,7 @@
       "close": 960.65,
       "prev_close": 955.17,
       "change_pct": 0.57,
-      "volume": 605686,
+      "volume": 606000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4663,7 +4663,7 @@
       "close": 115.3,
       "prev_close": 116.02,
       "change_pct": -0.62,
-      "volume": 1396759,
+      "volume": 1397200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4676,7 +4676,7 @@
       "close": 58.03,
       "prev_close": 58.99,
       "change_pct": -1.63,
-      "volume": 8640760,
+      "volume": 8647500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4689,7 +4689,7 @@
       "close": 70.79,
       "prev_close": 70.17,
       "change_pct": 0.88,
-      "volume": 1426704,
+      "volume": 1474600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4702,7 +4702,7 @@
       "close": 139.51,
       "prev_close": 141.37,
       "change_pct": -1.32,
-      "volume": 7159949,
+      "volume": 7231300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4715,7 +4715,7 @@
       "close": 28.32,
       "prev_close": 28.61,
       "change_pct": -1.01,
-      "volume": 19985452,
+      "volume": 20754600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4728,7 +4728,7 @@
       "close": 14.64,
       "prev_close": 14.64,
       "change_pct": 0.0,
-      "volume": 34250920,
+      "volume": 34287800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4741,7 +4741,7 @@
       "close": 188.05,
       "prev_close": 185.55,
       "change_pct": 1.35,
-      "volume": 4714239,
+      "volume": 4882400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4754,7 +4754,7 @@
       "close": 251.23,
       "prev_close": 252.79,
       "change_pct": -0.62,
-      "volume": 2115779,
+      "volume": 2141300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4767,7 +4767,7 @@
       "close": 104.67,
       "prev_close": 104.18,
       "change_pct": 0.47,
-      "volume": 1591434,
+      "volume": 1627700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4780,7 +4780,7 @@
       "close": 214.38,
       "prev_close": 219.56,
       "change_pct": -2.36,
-      "volume": 1897444,
+      "volume": 2162300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4793,7 +4793,7 @@
       "close": 124.41,
       "prev_close": 123.7,
       "change_pct": 0.57,
-      "volume": 1023970,
+      "volume": 1071000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4806,7 +4806,7 @@
       "close": 35.74,
       "prev_close": 35.63,
       "change_pct": 0.31,
-      "volume": 7238436,
+      "volume": 7238600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4819,7 +4819,7 @@
       "close": 109.45,
       "prev_close": 109.03,
       "change_pct": 0.39,
-      "volume": 1197364,
+      "volume": 1289400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4832,7 +4832,7 @@
       "close": 175.15,
       "prev_close": 174.32,
       "change_pct": 0.48,
-      "volume": 8969357,
+      "volume": 10835100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4845,7 +4845,7 @@
       "close": 228.37,
       "prev_close": 229.37,
       "change_pct": -0.44,
-      "volume": 2621800,
+      "volume": 2698000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4858,7 +4858,7 @@
       "close": 127.94,
       "prev_close": 127.99,
       "change_pct": -0.04,
-      "volume": 2168800,
+      "volume": 2413700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4871,7 +4871,7 @@
       "close": 119.37,
       "prev_close": 120.98,
       "change_pct": -1.33,
-      "volume": 1525437,
+      "volume": 1525500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4884,7 +4884,7 @@
       "close": 196.6,
       "prev_close": 196.88,
       "change_pct": -0.14,
-      "volume": 1139945,
+      "volume": 1204500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4897,7 +4897,7 @@
       "close": 76.8,
       "prev_close": 76.56,
       "change_pct": 0.31,
-      "volume": 2429496,
+      "volume": 3639700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4910,7 +4910,7 @@
       "close": 334.96,
       "prev_close": 333.96,
       "change_pct": 0.3,
-      "volume": 712246,
+      "volume": 712200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4923,7 +4923,7 @@
       "close": 126.98,
       "prev_close": 126.98,
       "change_pct": 0.0,
-      "volume": 1546659,
+      "volume": 1548600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4936,7 +4936,7 @@
       "close": 121.69,
       "prev_close": 117.15,
       "change_pct": 3.88,
-      "volume": 1612719,
+      "volume": 1648900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4949,7 +4949,7 @@
       "close": 169.03,
       "prev_close": 166.6,
       "change_pct": 1.46,
-      "volume": 8580414,
+      "volume": 8621700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4962,7 +4962,7 @@
       "close": 680.28,
       "prev_close": 679.75,
       "change_pct": 0.08,
-      "volume": 1820092,
+      "volume": 1828700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4975,7 +4975,7 @@
       "close": 264.55,
       "prev_close": 269.43,
       "change_pct": -1.81,
-      "volume": 1410483,
+      "volume": 1438500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -4988,7 +4988,7 @@
       "close": 404.56,
       "prev_close": 408.98,
       "change_pct": -1.08,
-      "volume": 451371,
+      "volume": 473400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5001,7 +5001,7 @@
       "close": 162.1,
       "prev_close": 161.15,
       "change_pct": 0.59,
-      "volume": 1154989,
+      "volume": 1155700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5014,7 +5014,7 @@
       "close": 97.57,
       "prev_close": 97.18,
       "change_pct": 0.4,
-      "volume": 2630558,
+      "volume": 2674700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5027,7 +5027,7 @@
       "close": 59.6,
       "prev_close": 59.34,
       "change_pct": 0.44,
-      "volume": 5388189,
+      "volume": 6682200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5040,7 +5040,7 @@
       "close": 75.05,
       "prev_close": 74.75,
       "change_pct": 0.4,
-      "volume": 2368747,
+      "volume": 2381300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5053,7 +5053,7 @@
       "close": 1001.37,
       "prev_close": 998.61,
       "change_pct": 0.28,
-      "volume": 603207,
+      "volume": 628700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5066,7 +5066,7 @@
       "close": 26.5,
       "prev_close": 27.09,
       "change_pct": -2.18,
-      "volume": 13441783,
+      "volume": 13442600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5079,7 +5079,7 @@
       "close": 247.2,
       "prev_close": 248.78,
       "change_pct": -0.64,
-      "volume": 1700123,
+      "volume": 1791600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5092,7 +5092,7 @@
       "close": 235.0,
       "prev_close": 236.41,
       "change_pct": -0.6,
-      "volume": 789575,
+      "volume": 832100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5105,7 +5105,7 @@
       "close": 155.86,
       "prev_close": 156.67,
       "change_pct": -0.52,
-      "volume": 748608,
+      "volume": 813200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5118,7 +5118,7 @@
       "close": 73.2,
       "prev_close": 75.42,
       "change_pct": -2.94,
-      "volume": 31326319,
+      "volume": 31570100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5131,7 +5131,7 @@
       "close": 406.93,
       "prev_close": 400.58,
       "change_pct": 1.59,
-      "volume": 570858,
+      "volume": 601200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5144,7 +5144,7 @@
       "close": 36.86,
       "prev_close": 37.91,
       "change_pct": -2.77,
-      "volume": 4711371,
+      "volume": 4711400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5157,7 +5157,7 @@
       "close": 485.5,
       "prev_close": 488.5,
       "change_pct": -0.61,
-      "volume": 475683,
+      "volume": 475800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5170,7 +5170,7 @@
       "close": 206.81,
       "prev_close": 207.62,
       "change_pct": -0.39,
-      "volume": 3150042,
+      "volume": 3236500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5183,7 +5183,7 @@
       "close": 333.1,
       "prev_close": 330.65,
       "change_pct": 0.74,
-      "volume": 1165014,
+      "volume": 1199100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5196,7 +5196,7 @@
       "close": 205.49,
       "prev_close": 203.76,
       "change_pct": 0.85,
-      "volume": 3937146,
+      "volume": 3939600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5209,7 +5209,7 @@
       "close": 461.07,
       "prev_close": 468.0,
       "change_pct": -1.48,
-      "volume": 1435605,
+      "volume": 1460000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5222,7 +5222,7 @@
       "close": 182.88,
       "prev_close": 192.37,
       "change_pct": -4.93,
-      "volume": 24867192,
+      "volume": 25199600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5233,9 +5233,9 @@
       "name": "Sandisk",
       "sector": "Information Technology",
       "close": 101.12,
-      "prev_close": 101.12,
-      "change_pct": 0.0,
-      "volume": 142909454,
+      "prev_close": 90.07,
+      "change_pct": 12.27,
+      "volume": 149292600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5248,7 +5248,7 @@
       "close": 173.75,
       "prev_close": 177.29,
       "change_pct": -2.0,
-      "volume": 767572,
+      "volume": 767600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5261,7 +5261,7 @@
       "close": 49.15,
       "prev_close": 49.91,
       "change_pct": -1.52,
-      "volume": 9279034,
+      "volume": 9321200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5274,7 +5274,7 @@
       "close": 581.69,
       "prev_close": 577.38,
       "change_pct": 0.75,
-      "volume": 4249093,
+      "volume": 4260900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5287,7 +5287,7 @@
       "close": 81.81,
       "prev_close": 80.56,
       "change_pct": 1.55,
-      "volume": 5039868,
+      "volume": 5355300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5300,7 +5300,7 @@
       "close": 87.75,
       "prev_close": 90.04,
       "change_pct": -2.54,
-      "volume": 26958031,
+      "volume": 28452700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5313,7 +5313,7 @@
       "close": 360.52,
       "prev_close": 358.43,
       "change_pct": 0.58,
-      "volume": 922094,
+      "volume": 1021800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5326,7 +5326,7 @@
       "close": 230.54,
       "prev_close": 230.68,
       "change_pct": -0.06,
-      "volume": 1083787,
+      "volume": 1181700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5339,7 +5339,7 @@
       "close": 6.38,
       "prev_close": 6.43,
       "change_pct": -0.78,
-      "volume": 11291711,
+      "volume": 11347400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5352,7 +5352,7 @@
       "close": 81.94,
       "prev_close": 77.3,
       "change_pct": 6.0,
-      "volume": 4485780,
+      "volume": 4488600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5365,7 +5365,7 @@
       "close": 132.58,
       "prev_close": 131.9,
       "change_pct": 0.52,
-      "volume": 1469092,
+      "volume": 1469300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5378,7 +5378,7 @@
       "close": 42.15,
       "prev_close": 41.2,
       "change_pct": 2.31,
-      "volume": 3690080,
+      "volume": 3690300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5391,7 +5391,7 @@
       "close": 357.72,
       "prev_close": 355.49,
       "change_pct": 0.63,
-      "volume": 382018,
+      "volume": 382100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5404,7 +5404,7 @@
       "close": 85.5,
       "prev_close": 84.76,
       "change_pct": 0.87,
-      "volume": 1347004,
+      "volume": 1676600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5417,7 +5417,7 @@
       "close": 96.15,
       "prev_close": 95.89,
       "change_pct": 0.27,
-      "volume": 5541193,
+      "volume": 5642300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5430,7 +5430,7 @@
       "close": 47.13,
       "prev_close": 46.26,
       "change_pct": 1.88,
-      "volume": 3325822,
+      "volume": 3559600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5443,7 +5443,7 @@
       "close": 109.36,
       "prev_close": 111.86,
       "change_pct": -2.23,
-      "volume": 1841932,
+      "volume": 1842200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5456,7 +5456,7 @@
       "close": 109.4,
       "prev_close": 110.01,
       "change_pct": -0.55,
-      "volume": 5395480,
+      "volume": 5401000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5469,7 +5469,7 @@
       "close": 164.24,
       "prev_close": 166.4,
       "change_pct": -1.3,
-      "volume": 1273262,
+      "volume": 1303200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5482,7 +5482,7 @@
       "close": 225.08,
       "prev_close": 221.51,
       "change_pct": 1.61,
-      "volume": 807704,
+      "volume": 832500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5495,7 +5495,7 @@
       "close": 255.99,
       "prev_close": 258.55,
       "change_pct": -0.99,
-      "volume": 471792,
+      "volume": 478900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5508,7 +5508,7 @@
       "close": 313.65,
       "prev_close": 315.97,
       "change_pct": -0.73,
-      "volume": 2198300,
+      "volume": 2201800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5521,7 +5521,7 @@
       "close": 25.93,
       "prev_close": 25.58,
       "change_pct": 1.37,
-      "volume": 35971243,
+      "volume": 36176400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5534,7 +5534,7 @@
       "close": 66.55,
       "prev_close": 67.27,
       "change_pct": -1.07,
-      "volume": 2533230,
+      "volume": 2534400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5547,7 +5547,7 @@
       "close": 425.95,
       "prev_close": 427.35,
       "change_pct": -0.33,
-      "volume": 1479663,
+      "volume": 1481600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5560,7 +5560,7 @@
       "close": 82.16,
       "prev_close": 81.74,
       "change_pct": 0.51,
-      "volume": 2245153,
+      "volume": 2245200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5573,7 +5573,7 @@
       "close": 168.72,
       "prev_close": 173.62,
       "change_pct": -2.82,
-      "volume": 3166634,
+      "volume": 3224300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5586,7 +5586,7 @@
       "close": 104.54,
       "prev_close": 104.01,
       "change_pct": 0.51,
-      "volume": 1658516,
+      "volume": 1660500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5599,7 +5599,7 @@
       "close": 229.2,
       "prev_close": 240.29,
       "change_pct": -4.62,
-      "volume": 4269332,
+      "volume": 4275300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5612,7 +5612,7 @@
       "close": 131.94,
       "prev_close": 131.63,
       "change_pct": 0.24,
-      "volume": 1578122,
+      "volume": 1579600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5625,7 +5625,7 @@
       "close": 303.1,
       "prev_close": 307.45,
       "change_pct": -1.41,
-      "volume": 1201460,
+      "volume": 1230400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5638,7 +5638,7 @@
       "close": 175.95,
       "prev_close": 176.26,
       "change_pct": -0.18,
-      "volume": 2809984,
+      "volume": 2896700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5651,7 +5651,7 @@
       "close": 216.41,
       "prev_close": 212.98,
       "change_pct": 1.61,
-      "volume": 1224260,
+      "volume": 1225100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5664,7 +5664,7 @@
       "close": 683.78,
       "prev_close": 668.75,
       "change_pct": 2.25,
-      "volume": 384993,
+      "volume": 385700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5677,7 +5677,7 @@
       "close": 254.92,
       "prev_close": 241.0,
       "change_pct": 5.78,
-      "volume": 3569345,
+      "volume": 3573700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5690,7 +5690,7 @@
       "close": 424.76,
       "prev_close": 424.59,
       "change_pct": 0.04,
-      "volume": 23434829,
+      "volume": 24901600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5703,7 +5703,7 @@
       "close": 294.63,
       "prev_close": 284.85,
       "change_pct": 3.43,
-      "volume": 5397470,
+      "volume": 5569100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5716,7 +5716,7 @@
       "close": 273.84,
       "prev_close": 274.2,
       "change_pct": -0.13,
-      "volume": 381608,
+      "volume": 381600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5729,7 +5729,7 @@
       "close": 83.67,
       "prev_close": 83.26,
       "change_pct": 0.49,
-      "volume": 2413506,
+      "volume": 2413600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5742,7 +5742,7 @@
       "close": 694.51,
       "prev_close": 702.5,
       "change_pct": -1.14,
-      "volume": 1728348,
+      "volume": 2118500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5755,7 +5755,7 @@
       "close": 137.53,
       "prev_close": 136.62,
       "change_pct": 0.67,
-      "volume": 5172962,
+      "volume": 5417000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5768,7 +5768,7 @@
       "close": 203.96,
       "prev_close": 203.78,
       "change_pct": 0.09,
-      "volume": 1007981,
+      "volume": 1008000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5781,7 +5781,7 @@
       "close": 37.75,
       "prev_close": 37.73,
       "change_pct": 0.05,
-      "volume": 7800948,
+      "volume": 7801700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5794,7 +5794,7 @@
       "close": 433.52,
       "prev_close": 428.31,
       "change_pct": 1.22,
-      "volume": 1061487,
+      "volume": 1234000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5807,7 +5807,7 @@
       "close": 1219.12,
       "prev_close": 1203.28,
       "change_pct": 1.32,
-      "volume": 171973,
+      "volume": 174400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5820,7 +5820,7 @@
       "close": 402.18,
       "prev_close": 408.04,
       "change_pct": -1.44,
-      "volume": 1567209,
+      "volume": 1871000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5833,7 +5833,7 @@
       "close": 54.49,
       "prev_close": 55.31,
       "change_pct": -1.48,
-      "volume": 2266280,
+      "volume": 2499800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5846,7 +5846,7 @@
       "close": 46.4,
       "prev_close": 47.28,
       "change_pct": -1.86,
-      "volume": 7330893,
+      "volume": 7330900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5859,7 +5859,7 @@
       "close": 192.28,
       "prev_close": 194.1,
       "change_pct": -0.94,
-      "volume": 1524045,
+      "volume": 1526900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5872,7 +5872,7 @@
       "close": 418.0,
       "prev_close": 420.85,
       "change_pct": -0.68,
-      "volume": 455767,
+      "volume": 460900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5885,7 +5885,7 @@
       "close": 62.68,
       "prev_close": 62.87,
       "change_pct": -0.3,
-      "volume": 2900546,
+      "volume": 3531800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5898,7 +5898,7 @@
       "close": 56.94,
       "prev_close": 58.49,
       "change_pct": -2.65,
-      "volume": 7179339,
+      "volume": 7180700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5911,7 +5911,7 @@
       "close": 65.34,
       "prev_close": 66.13,
       "change_pct": -1.19,
-      "volume": 18954257,
+      "volume": 18983900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5924,7 +5924,7 @@
       "close": 37.07,
       "prev_close": 36.68,
       "change_pct": 1.06,
-      "volume": 6218739,
+      "volume": 6291000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5937,7 +5937,7 @@
       "close": 636.45,
       "prev_close": 649.18,
       "change_pct": -1.96,
-      "volume": 943950,
+      "volume": 1022900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5950,7 +5950,7 @@
       "close": 301.96,
       "prev_close": 303.54,
       "change_pct": -0.52,
-      "volume": 2686625,
+      "volume": 2752200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5963,7 +5963,7 @@
       "close": 108.95,
       "prev_close": 106.99,
       "change_pct": 1.83,
-      "volume": 2862826,
+      "volume": 2863600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5976,7 +5976,7 @@
       "close": 119.13,
       "prev_close": 117.76,
       "change_pct": 1.16,
-      "volume": 4613045,
+      "volume": 4955600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -5989,7 +5989,7 @@
       "close": 1169.0,
       "prev_close": 1125.6,
       "change_pct": 3.86,
-      "volume": 524627,
+      "volume": 560900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6002,7 +6002,7 @@
       "close": 362.97,
       "prev_close": 359.25,
       "change_pct": 1.04,
-      "volume": 6076490,
+      "volume": 6765400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6015,7 +6015,7 @@
       "close": 175.7,
       "prev_close": 174.65,
       "change_pct": 0.6,
-      "volume": 554784,
+      "volume": 562500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6028,7 +6028,7 @@
       "close": 356.86,
       "prev_close": 356.72,
       "change_pct": 0.04,
-      "volume": 2230528,
+      "volume": 2240800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6041,7 +6041,7 @@
       "close": 267.48,
       "prev_close": 272.2,
       "change_pct": -1.73,
-      "volume": 1637962,
+      "volume": 1893300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6054,7 +6054,7 @@
       "close": 88.89,
       "prev_close": 88.29,
       "change_pct": 0.68,
-      "volume": 2934266,
+      "volume": 2940500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6067,7 +6067,7 @@
       "close": 119.74,
       "prev_close": 120.05,
       "change_pct": -0.26,
-      "volume": 1118669,
+      "volume": 1119100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6080,7 +6080,7 @@
       "close": 326.59,
       "prev_close": 334.07,
       "change_pct": -2.24,
-      "volume": 769645,
+      "volume": 820300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6093,7 +6093,7 @@
       "close": 196.76,
       "prev_close": 205.14,
       "change_pct": -4.09,
-      "volume": 1371685,
+      "volume": 1371700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6106,7 +6106,7 @@
       "close": 47.43,
       "prev_close": 47.82,
       "change_pct": -0.82,
-      "volume": 13001608,
+      "volume": 13239500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6119,7 +6119,7 @@
       "close": 532.75,
       "prev_close": 539.87,
       "change_pct": -1.32,
-      "volume": 977015,
+      "volume": 1050100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6132,7 +6132,7 @@
       "close": 205.54,
       "prev_close": 202.97,
       "change_pct": 1.27,
-      "volume": 4381567,
+      "volume": 4391600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6145,7 +6145,7 @@
       "close": 19.87,
       "prev_close": 19.76,
       "change_pct": 0.56,
-      "volume": 5940724,
+      "volume": 6006100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6158,7 +6158,7 @@
       "close": 24.43,
       "prev_close": 24.51,
       "change_pct": -0.33,
-      "volume": 10532850,
+      "volume": 10535400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6171,7 +6171,7 @@
       "close": 430.33,
       "prev_close": 433.11,
       "change_pct": -0.64,
-      "volume": 5539837,
+      "volume": 5586400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6184,7 +6184,7 @@
       "close": 133.72,
       "prev_close": 134.14,
       "change_pct": -0.31,
-      "volume": 3406660,
+      "volume": 3415900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6197,7 +6197,7 @@
       "close": 65.44,
       "prev_close": 65.14,
       "change_pct": 0.46,
-      "volume": 5419907,
+      "volume": 5577600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6210,7 +6210,7 @@
       "close": 290.05,
       "prev_close": 286.55,
       "change_pct": 1.22,
-      "volume": 1123960,
+      "volume": 1211200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6223,7 +6223,7 @@
       "close": 71.52,
       "prev_close": 70.24,
       "change_pct": 1.82,
-      "volume": 2767758,
+      "volume": 3081900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6236,7 +6236,7 @@
       "close": 76.63,
       "prev_close": 77.34,
       "change_pct": -0.92,
-      "volume": 1245308,
+      "volume": 1263900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6249,7 +6249,7 @@
       "close": 1448.99,
       "prev_close": 1445.07,
       "change_pct": 0.27,
-      "volume": 147813,
+      "volume": 147800,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6262,7 +6262,7 @@
       "close": 301.96,
       "prev_close": 299.33,
       "change_pct": 0.88,
-      "volume": 704109,
+      "volume": 705100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6275,7 +6275,7 @@
       "close": 126.04,
       "prev_close": 126.64,
       "change_pct": -0.47,
-      "volume": 14546855,
+      "volume": 14902300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6288,7 +6288,7 @@
       "close": 129.95,
       "prev_close": 131.35,
       "change_pct": -1.07,
-      "volume": 10067171,
+      "volume": 12281600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6301,7 +6301,7 @@
       "close": 242.12,
       "prev_close": 244.45,
       "change_pct": -0.95,
-      "volume": 1899320,
+      "volume": 1921300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6314,7 +6314,7 @@
       "close": 484.15,
       "prev_close": 480.6,
       "change_pct": 0.74,
-      "volume": 927411,
+      "volume": 938400,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6327,7 +6327,7 @@
       "close": 119.33,
       "prev_close": 118.75,
       "change_pct": 0.49,
-      "volume": 2014099,
+      "volume": 2014100,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6340,7 +6340,7 @@
       "close": 81.06,
       "prev_close": 81.86,
       "change_pct": -0.98,
-      "volume": 11250979,
+      "volume": 11684300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6353,7 +6353,7 @@
       "close": 250.74,
       "prev_close": 245.24,
       "change_pct": 2.24,
-      "volume": 2419017,
+      "volume": 2426000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6366,7 +6366,7 @@
       "close": 365.77,
       "prev_close": 364.53,
       "change_pct": 0.34,
-      "volume": 619261,
+      "volume": 712600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6379,7 +6379,7 @@
       "close": 329.78,
       "prev_close": 323.2,
       "change_pct": 2.04,
-      "volume": 4713304,
+      "volume": 4845600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6392,7 +6392,7 @@
       "close": 20.77,
       "prev_close": 20.61,
       "change_pct": 0.78,
-      "volume": 8131429,
+      "volume": 8182900,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6405,7 +6405,7 @@
       "close": 192.95,
       "prev_close": 192.01,
       "change_pct": 0.49,
-      "volume": 1919877,
+      "volume": 1950200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6418,7 +6418,7 @@
       "close": 73.83,
       "prev_close": 72.29,
       "change_pct": 2.13,
-      "volume": 12223407,
+      "volume": 12975300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6431,7 +6431,7 @@
       "close": 353.24,
       "prev_close": 353.96,
       "change_pct": -0.2,
-      "volume": 445230,
+      "volume": 445200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6444,7 +6444,7 @@
       "close": 170.55,
       "prev_close": 176.15,
       "change_pct": -3.18,
-      "volume": 2491971,
+      "volume": 2492200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6457,7 +6457,7 @@
       "close": 81.9,
       "prev_close": 82.27,
       "change_pct": -0.45,
-      "volume": 1457851,
+      "volume": 1515500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6470,7 +6470,7 @@
       "close": 82.41,
       "prev_close": 82.02,
       "change_pct": 0.48,
-      "volume": 6952460,
+      "volume": 6952500,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6483,7 +6483,7 @@
       "close": 100.12,
       "prev_close": 98.14,
       "change_pct": 2.02,
-      "volume": 2487362,
+      "volume": 2539200,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6496,7 +6496,7 @@
       "close": 166.93,
       "prev_close": 165.17,
       "change_pct": 1.07,
-      "volume": 1195360,
+      "volume": 1199000,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6509,7 +6509,7 @@
       "close": 328.89,
       "prev_close": 329.44,
       "change_pct": -0.17,
-      "volume": 294575,
+      "volume": 294700,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6522,7 +6522,7 @@
       "close": 106.09,
       "prev_close": 105.72,
       "change_pct": 0.35,
-      "volume": 1472284,
+      "volume": 1472300,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
@@ -6535,7 +6535,7 @@
       "close": 78.59,
       "prev_close": 78.0,
       "change_pct": 0.76,
-      "volume": 4225857,
+      "volume": 4840600,
       "last_date": "2026-12-03",
       "market_cap": 0,
       "currency": "USD"
