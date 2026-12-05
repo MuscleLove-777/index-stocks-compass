@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 19:55 JST",
+  "updated": "2026-12-05 12:20 JST",
   "members": [
     {
       "ticker": "6857.T",
@@ -2320,11 +2320,11 @@
       "wiki_ticker": "6302.T",
       "name": "Sumitomo Heavy Ind., Ltd.",
       "sector": "Machinery",
-      "close": null,
-      "prev_close": null,
-      "change_pct": null,
-      "volume": null,
-      "last_date": null,
+      "close": 5050.0,
+      "prev_close": 5247.0,
+      "change_pct": -3.75,
+      "volume": 571900,
+      "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "JPY"
     },
