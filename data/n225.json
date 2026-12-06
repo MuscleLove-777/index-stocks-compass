@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 12:20 JST",
+  "updated": "2026-12-06 11:58 JST",
   "members": [
     {
       "ticker": "6857.T",
@@ -2632,11 +2632,11 @@
       "wiki_ticker": "5301.T",
       "name": "Tokai Carbon Co., Ltd.",
       "sector": "Glass & Ceramics",
-      "close": 1551.0,
-      "prev_close": 1604.5,
-      "change_pct": -3.33,
-      "volume": 1372900,
-      "last_date": "2026-12-04",
+      "close": null,
+      "prev_close": null,
+      "change_pct": null,
+      "volume": null,
+      "last_date": null,
       "market_cap": 0,
       "currency": "JPY"
     },

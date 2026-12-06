@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 12:20 JST",
+  "updated": "2026-12-06 11:58 JST",
   "members": [
     {
       "ticker": "AEM.TO",
@@ -9,7 +9,7 @@
       "close": 260.05,
       "prev_close": 255.44,
       "change_pct": 1.8,
-      "volume": 561968,
+      "volume": 562000,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -22,7 +22,7 @@
       "close": 85.08,
       "prev_close": 83.3,
       "change_pct": 2.14,
-      "volume": 1308574,
+      "volume": 1308600,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -35,7 +35,7 @@
       "close": 228.61,
       "prev_close": 230.29,
       "change_pct": -0.73,
-      "volume": 1844088,
+      "volume": 1844100,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -48,7 +48,7 @@
       "close": 119.18,
       "prev_close": 119.93,
       "change_pct": -0.63,
-      "volume": 2620755,
+      "volume": 2620800,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -61,7 +61,7 @@
       "close": 53.99,
       "prev_close": 52.91,
       "change_pct": 2.04,
-      "volume": 3390171,
+      "volume": 3390200,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -74,7 +74,7 @@
       "close": 30.38,
       "prev_close": 30.01,
       "change_pct": 1.23,
-      "volume": 5482814,
+      "volume": 5482800,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -87,7 +87,7 @@
       "close": 76.96,
       "prev_close": 79.06,
       "change_pct": -2.66,
-      "volume": 2576024,
+      "volume": 2576000,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -100,7 +100,7 @@
       "close": 61.45,
       "prev_close": 62.99,
       "change_pct": -2.44,
-      "volume": 3912991,
+      "volume": 3913000,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -126,7 +126,7 @@
       "close": 41.03,
       "prev_close": 41.22,
       "change_pct": -0.46,
-      "volume": 853676,
+      "volume": 853700,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -139,7 +139,7 @@
       "close": 93.94,
       "prev_close": 97.19,
       "change_pct": -3.34,
-      "volume": 1093257,
+      "volume": 1093300,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -152,7 +152,7 @@
       "close": 155.69,
       "prev_close": 155.43,
       "change_pct": 0.17,
-      "volume": 1505866,
+      "volume": 1505900,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -165,7 +165,7 @@
       "close": 183.4,
       "prev_close": 183.72,
       "change_pct": -0.17,
-      "volume": 1816042,
+      "volume": 1816000,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -178,7 +178,7 @@
       "close": 67.0,
       "prev_close": 67.19,
       "change_pct": -0.28,
-      "volume": 25371771,
+      "volume": 25371800,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -191,7 +191,7 @@
       "close": 136.61,
       "prev_close": 136.86,
       "change_pct": -0.18,
-      "volume": 1251568,
+      "volume": 1251600,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -204,7 +204,7 @@
       "close": 227.39,
       "prev_close": 225.55,
       "change_pct": 0.82,
-      "volume": 101119,
+      "volume": 101100,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -217,7 +217,7 @@
       "close": 105.62,
       "prev_close": 103.86,
       "change_pct": 1.69,
-      "volume": 389419,
+      "volume": 389400,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -230,7 +230,7 @@
       "close": 291.99,
       "prev_close": 328.63,
       "change_pct": -11.15,
-      "volume": 699451,
+      "volume": 699500,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -243,7 +243,7 @@
       "close": 40.29,
       "prev_close": 40.6,
       "change_pct": -0.76,
-      "volume": 3477034,
+      "volume": 3477000,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -256,7 +256,7 @@
       "close": 121.86,
       "prev_close": 120.44,
       "change_pct": 1.18,
-      "volume": 667765,
+      "volume": 667800,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -269,7 +269,7 @@
       "close": 3128.24,
       "prev_close": 3180.35,
       "change_pct": -1.64,
-      "volume": 51138,
+      "volume": 51100,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -282,7 +282,7 @@
       "close": 224.24,
       "prev_close": 222.34,
       "change_pct": 0.85,
-      "volume": 628378,
+      "volume": 628400,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -295,7 +295,7 @@
       "close": 75.32,
       "prev_close": 74.24,
       "change_pct": 1.45,
-      "volume": 1061042,
+      "volume": 1061000,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -308,7 +308,7 @@
       "close": 69.22,
       "prev_close": 69.16,
       "change_pct": 0.09,
-      "volume": 6222328,
+      "volume": 6222300,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -321,7 +321,7 @@
       "close": 2768.82,
       "prev_close": 2767.83,
       "change_pct": 0.04,
-      "volume": 62076,
+      "volume": 62100,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -334,7 +334,7 @@
       "close": 27.47,
       "prev_close": 27.85,
       "change_pct": -1.36,
-      "volume": 1992961,
+      "volume": 1993000,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -347,7 +347,7 @@
       "close": 228.37,
       "prev_close": 230.16,
       "change_pct": -0.78,
-      "volume": 60005,
+      "volume": 60000,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -360,7 +360,7 @@
       "close": 85.75,
       "prev_close": 84.96,
       "change_pct": 0.93,
-      "volume": 2763425,
+      "volume": 2763400,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -373,7 +373,7 @@
       "close": 382.45,
       "prev_close": 374.67,
       "change_pct": 2.08,
-      "volume": 229816,
+      "volume": 229800,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -386,7 +386,7 @@
       "close": 118.37,
       "prev_close": 117.06,
       "change_pct": 1.12,
-      "volume": 345586,
+      "volume": 345600,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -399,7 +399,7 @@
       "close": 49.43,
       "prev_close": 50.12,
       "change_pct": -1.38,
-      "volume": 447184,
+      "volume": 447200,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -412,7 +412,7 @@
       "close": 58.65,
       "prev_close": 57.85,
       "change_pct": 1.38,
-      "volume": 6143575,
+      "volume": 6143600,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -425,7 +425,7 @@
       "close": 174.77,
       "prev_close": 177.14,
       "change_pct": -1.34,
-      "volume": 640229,
+      "volume": 640200,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -438,7 +438,7 @@
       "close": 279.78,
       "prev_close": 276.37,
       "change_pct": 1.23,
-      "volume": 264333,
+      "volume": 264300,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -451,7 +451,7 @@
       "close": 28.84,
       "prev_close": 28.6,
       "change_pct": 0.84,
-      "volume": 3175765,
+      "volume": 3175800,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -464,7 +464,7 @@
       "close": 71.27,
       "prev_close": 70.99,
       "change_pct": 0.39,
-      "volume": 1267550,
+      "volume": 1267600,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -477,7 +477,7 @@
       "close": 91.51,
       "prev_close": 92.11,
       "change_pct": -0.65,
-      "volume": 1275768,
+      "volume": 1275800,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -490,7 +490,7 @@
       "close": 60.02,
       "prev_close": 60.57,
       "change_pct": -0.91,
-      "volume": 7993839,
+      "volume": 7993800,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -503,7 +503,7 @@
       "close": 95.63,
       "prev_close": 94.72,
       "change_pct": 0.96,
-      "volume": 670425,
+      "volume": 670400,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -516,7 +516,7 @@
       "close": 97.77,
       "prev_close": 98.83,
       "change_pct": -1.07,
-      "volume": 826010,
+      "volume": 826000,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -529,7 +529,7 @@
       "close": 32.0,
       "prev_close": 32.62,
       "change_pct": -1.9,
-      "volume": 589690,
+      "volume": 589700,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -542,7 +542,7 @@
       "close": 73.75,
       "prev_close": 73.73,
       "change_pct": 0.03,
-      "volume": 1442096,
+      "volume": 1442100,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -555,7 +555,7 @@
       "close": 95.79,
       "prev_close": 96.22,
       "change_pct": -0.45,
-      "volume": 687958,
+      "volume": 688000,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -568,7 +568,7 @@
       "close": 114.83,
       "prev_close": 113.86,
       "change_pct": 0.85,
-      "volume": 1326177,
+      "volume": 1326200,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -581,7 +581,7 @@
       "close": 51.88,
       "prev_close": 50.19,
       "change_pct": 3.37,
-      "volume": 2312193,
+      "volume": 2312200,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -594,7 +594,7 @@
       "close": 269.48,
       "prev_close": 267.53,
       "change_pct": 0.73,
-      "volume": 3206556,
+      "volume": 3206600,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -607,7 +607,7 @@
       "close": 45.19,
       "prev_close": 44.63,
       "change_pct": 1.25,
-      "volume": 783945,
+      "volume": 783900,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -620,7 +620,7 @@
       "close": 201.59,
       "prev_close": 201.0,
       "change_pct": 0.29,
-      "volume": 1693913,
+      "volume": 1693900,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -633,7 +633,7 @@
       "close": 100.1,
       "prev_close": 100.79,
       "change_pct": -0.68,
-      "volume": 1212472,
+      "volume": 1212500,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -646,7 +646,7 @@
       "close": 96.55,
       "prev_close": 96.81,
       "change_pct": -0.27,
-      "volume": 5648480,
+      "volume": 5648500,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -659,7 +659,7 @@
       "close": 95.47,
       "prev_close": 95.21,
       "change_pct": 0.27,
-      "volume": 3446105,
+      "volume": 3446100,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -685,7 +685,7 @@
       "close": 14.83,
       "prev_close": 14.28,
       "change_pct": 3.85,
-      "volume": 7621153,
+      "volume": 7621200,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -698,7 +698,7 @@
       "close": 156.66,
       "prev_close": 153.34,
       "change_pct": 2.17,
-      "volume": 330365,
+      "volume": 330400,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -711,7 +711,7 @@
       "close": 160.19,
       "prev_close": 160.49,
       "change_pct": -0.19,
-      "volume": 4475329,
+      "volume": 4475300,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -724,7 +724,7 @@
       "close": 62.65,
       "prev_close": 64.31,
       "change_pct": -2.58,
-      "volume": 2110877,
+      "volume": 2110900,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -737,7 +737,7 @@
       "close": 256.94,
       "prev_close": 254.11,
       "change_pct": 1.11,
-      "volume": 375494,
+      "volume": 375500,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -750,7 +750,7 @@
       "close": 198.02,
       "prev_close": 195.24,
       "change_pct": 1.42,
-      "volume": 682436,
+      "volume": 682400,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
@@ -763,7 +763,7 @@
       "close": 206.32,
       "prev_close": 206.09,
       "change_pct": 0.11,
-      "volume": 896413,
+      "volume": 896400,
       "last_date": "2026-12-04",
       "market_cap": 0,
       "currency": "CAD"
