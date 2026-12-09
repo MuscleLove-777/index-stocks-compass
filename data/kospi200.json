@@ -1,4 +1,135 @@
 {
-  "updated": "2026-12-08 16:25 JST",
-  "members": []
+  "updated": "2026-12-09 15:26 JST",
+  "members": [
+    {
+      "ticker": "005930.KS",
+      "wiki_ticker": "KRX: 005930",
+      "name": "Samsung Electronics",
+      "sector": "",
+      "close": 181800.0,
+      "prev_close": 187000.0,
+      "change_pct": -2.78,
+      "volume": 9417813,
+      "last_date": "2026-12-09",
+      "market_cap": 0,
+      "currency": "KRW"
+    },
+    {
+      "ticker": "000660.KS",
+      "wiki_ticker": "KRX: 000660",
+      "name": "SK Hynix",
+      "sector": "",
+      "close": 1233500.0,
+      "prev_close": 1270000.0,
+      "change_pct": -2.87,
+      "volume": 1754750,
+      "last_date": "2026-12-09",
+      "market_cap": 0,
+      "currency": "KRW"
+    },
+    {
+      "ticker": "207940.KS",
+      "wiki_ticker": "KRX: 207940",
+      "name": "Samsung Biologics",
+      "sector": "",
+      "close": 1426000.0,
+      "prev_close": 1364000.0,
+      "change_pct": 4.55,
+      "volume": 58512,
+      "last_date": "2026-12-09",
+      "market_cap": 0,
+      "currency": "KRW"
+    },
+    {
+      "ticker": "373220.KS",
+      "wiki_ticker": "KRX: 373220",
+      "name": "LG Energy Solution",
+      "sector": "",
+      "close": 332000.0,
+      "prev_close": 326000.0,
+      "change_pct": 1.84,
+      "volume": 302205,
+      "last_date": "2026-12-09",
+      "market_cap": 0,
+      "currency": "KRW"
+    },
+    {
+      "ticker": "005380.KS",
+      "wiki_ticker": "KRX: 005380",
+      "name": "Hyundai Motor Company",
+      "sector": "",
+      "close": 274000.0,
+      "prev_close": 270500.0,
+      "change_pct": 1.29,
+      "volume": 489023,
+      "last_date": "2026-12-09",
+      "market_cap": 0,
+      "currency": "KRW"
+    },
+    {
+      "ticker": "068270.KS",
+      "wiki_ticker": "KRX: 068270",
+      "name": "Celltrion",
+      "sector": "",
+      "close": 222000.0,
+      "prev_close": 219500.0,
+      "change_pct": 1.14,
+      "volume": 268165,
+      "last_date": "2026-12-09",
+      "market_cap": 0,
+      "currency": "KRW"
+    },
+    {
+      "ticker": "000270.KS",
+      "wiki_ticker": "KRX: 000270",
+      "name": "Kia",
+      "sector": "",
+      "close": 98000.0,
+      "prev_close": 100500.0,
+      "change_pct": -2.49,
+      "volume": 658271,
+      "last_date": "2026-12-09",
+      "market_cap": 0,
+      "currency": "KRW"
+    },
+    {
+      "ticker": "035420.KS",
+      "wiki_ticker": "KRX: 035420",
+      "name": "Naver Corporation",
+      "sector": "",
+      "close": 163700.0,
+      "prev_close": 162900.0,
+      "change_pct": 0.49,
+      "volume": 344586,
+      "last_date": "2026-12-09",
+      "market_cap": 0,
+      "currency": "KRW"
+    },
+    {
+      "ticker": "105560.KS",
+      "wiki_ticker": "KRX: 105560",
+      "name": "KB Financial Group",
+      "sector": "",
+      "close": 154100.0,
+      "prev_close": 154700.0,
+      "change_pct": -0.39,
+      "volume": 500067,
+      "last_date": "2026-12-09",
+      "market_cap": 0,
+      "currency": "KRW"
+    },
+    {
+      "ticker": "012450.KS",
+      "wiki_ticker": "KRX: 012450",
+      "name": "Hanwha Aerospace",
+      "sector": "",
+      "close": 719000.0,
+      "prev_close": 716000.0,
+      "change_pct": 0.42,
+      "volume": 78904,
+      "last_date": "2026-12-09",
+      "market_cap": 0,
+      "currency": "KRW"
+    }
+  ]
 }
