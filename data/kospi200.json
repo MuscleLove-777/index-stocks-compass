@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 20:23 JST",
+  "updated": "2026-12-12 20:42 JST",
   "members": [
     {
       "ticker": "005930.KS",
@@ -9,7 +9,7 @@
       "close": 175900.0,
       "prev_close": 186900.0,
       "change_pct": -5.89,
-      "volume": 17268391,
+      "volume": 15840719,
       "last_date": "2026-12-11",
       "market_cap": 0,
       "currency": "KRW"
@@ -22,7 +22,7 @@
       "close": 1165000.0,
       "prev_close": 1268000.0,
       "change_pct": -8.12,
-      "volume": 3319785,
+      "volume": 3025740,
       "last_date": "2026-12-11",
       "market_cap": 0,
       "currency": "KRW"
@@ -61,7 +61,7 @@
       "close": 271500.0,
       "prev_close": 278000.0,
       "change_pct": -2.34,
-      "volume": 717188,
+      "volume": 606684,
       "last_date": "2026-12-11",
       "market_cap": 0,
       "currency": "KRW"
@@ -74,7 +74,7 @@
       "close": 217500.0,
       "prev_close": 220500.0,
       "change_pct": -1.36,
-      "volume": 466201,
+      "volume": 408809,
       "last_date": "2026-12-11",
       "market_cap": 0,
       "currency": "KRW"
@@ -87,7 +87,7 @@
       "close": 97400.0,
       "prev_close": 98200.0,
       "change_pct": -0.81,
-      "volume": 743124,
+      "volume": 611529,
       "last_date": "2026-12-11",
       "market_cap": 0,
       "currency": "KRW"
@@ -100,7 +100,7 @@
       "close": 159000.0,
       "prev_close": 164500.0,
       "change_pct": -3.34,
-      "volume": 782855,
+      "volume": 724942,
       "last_date": "2026-12-11",
       "market_cap": 0,
       "currency": "KRW"
@@ -113,7 +113,7 @@
       "close": 143400.0,
       "prev_close": 153200.0,
       "change_pct": -6.4,
-      "volume": 1180777,
+      "volume": 1000588,
       "last_date": "2026-12-11",
       "market_cap": 0,
       "currency": "KRW"
@@ -126,7 +126,7 @@
       "close": 700000.0,
       "prev_close": 722000.0,
       "change_pct": -3.05,
-      "volume": 175939,
+      "volume": 166023,
       "last_date": "2026-12-11",
       "market_cap": 0,
       "currency": "KRW"
