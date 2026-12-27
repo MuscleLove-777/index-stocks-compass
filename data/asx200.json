@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 11:01 JST",
+  "updated": "2026-12-27 10:10 JST",
   "members": [
     {
       "ticker": "360.AX",
@@ -61,7 +61,7 @@
       "close": 7.07,
       "prev_close": 7.1,
       "change_pct": -0.42,
-      "volume": 204822,
+      "volume": 212415,
       "last_date": "2026-12-24",
       "market_cap": 0,
       "currency": "AUD"
@@ -555,7 +555,7 @@
       "close": 1.82,
       "prev_close": 1.76,
       "change_pct": 3.12,
-      "volume": 1257356,
+      "volume": 1266735,
       "last_date": "2026-12-24",
       "market_cap": 0,
       "currency": "AUD"
@@ -1829,7 +1829,7 @@
       "close": 3.8,
       "prev_close": 3.82,
       "change_pct": -0.52,
-      "volume": 102731,
+      "volume": 105910,
       "last_date": "2026-12-24",
       "market_cap": 0,
       "currency": "AUD"
@@ -2128,7 +2128,7 @@
       "close": 3.06,
       "prev_close": 3.0,
       "change_pct": 2.0,
-      "volume": 745572,
+      "volume": 773330,
       "last_date": "2026-12-24",
       "market_cap": 0,
       "currency": "AUD"
@@ -2375,7 +2375,7 @@
       "close": 2.68,
       "prev_close": 2.63,
       "change_pct": 1.9,
-      "volume": 1312611,
+      "volume": 1316320,
       "last_date": "2026-12-24",
       "market_cap": 0,
       "currency": "AUD"
