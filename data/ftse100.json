@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 10:10 JST",
+  "updated": "2026-12-28 10:56 JST",
   "members": [
     {
       "ticker": "III.L",
@@ -1073,8 +1073,8 @@
       "name": "Segro",
       "sector": "",
       "close": 968.4,
-      "prev_close": 950.4,
-      "change_pct": 1.89,
+      "prev_close": 968.0,
+      "change_pct": 0.04,
       "volume": 279598,
       "last_date": "2026-12-24",
       "market_cap": 0,
