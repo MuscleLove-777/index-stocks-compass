@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 10:56 JST",
+  "updated": "2026-12-29 13:07 JST",
   "members": [
     {
       "ticker": "III.L",
@@ -735,10 +735,10 @@
       "name": "Lion Finance Group",
       "sector": "",
       "close": 13820.0,
-      "prev_close": 13670.0,
-      "change_pct": 1.1,
-      "volume": 19706,
-      "last_date": "2026-12-24",
+      "prev_close": 13820.0,
+      "change_pct": 0.0,
+      "volume": 196,
+      "last_date": "2026-12-28",
       "market_cap": 0,
       "currency": "GBp"
     },
@@ -932,7 +932,7 @@
       "close": 4006.0,
       "prev_close": 4006.0,
       "change_pct": 0.0,
-      "volume": 132537,
+      "volume": 132538,
       "last_date": "2026-12-24",
       "market_cap": 0,
       "currency": "GBp"
@@ -1062,7 +1062,7 @@
       "close": 1624.5,
       "prev_close": 1613.0,
       "change_pct": 0.71,
-      "volume": 446631,
+      "volume": 446632,
       "last_date": "2026-12-24",
       "market_cap": 0,
       "currency": "GBp"
@@ -1073,8 +1073,8 @@
       "name": "Segro",
       "sector": "",
       "close": 968.4,
-      "prev_close": 968.0,
-      "change_pct": 0.04,
+      "prev_close": 950.4,
+      "change_pct": 1.89,
       "volume": 279598,
       "last_date": "2026-12-24",
       "market_cap": 0,
